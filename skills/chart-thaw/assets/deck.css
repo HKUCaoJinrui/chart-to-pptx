@@ -1,0 +1,435 @@
+.intro p {
+  max-width: 550px;
+}
+.start {
+  gap: 5px;
+}
+.start .actions button {
+  padding-inline: 14px;
+  min-height: 44px;
+}
+.local {
+  justify-content: flex-start;
+  gap: 5px;
+}
+#tryDeck {
+  flex: none;
+  min-height: 32px;
+  margin-left: auto;
+  color: var(--blue);
+  gap: 3px;
+}
+#tryDeck .icon {
+  color: inherit;
+}
+#deckPicker {
+  max-width: min(94vw, 800px);
+}
+#deckPicker .dialogHead {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+#deckTitle,
+#deckContext,
+.deckBody h3,
+#deckPicker .issue {
+  overflow-wrap: anywhere;
+}
+#deckStats,
+#deckPrivacy,
+#deckPicker #deckNotice,
+#deckPicker .deckBody p {
+  font-size: 13px;
+}
+#deckStats {
+  margin-top: 3px;
+}
+#deckList {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: minmax(0, 1fr);
+  margin-block: 16px;
+}
+#deckPicker .deckRow {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 0;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+}
+.deckBody {
+  min-width: 0;
+  flex: 1;
+}
+.cellReference {
+  display: block;
+  font: 12px var(--mono);
+  margin-top: 3px;
+  color: #78522a;
+}
+.deckTop,
+.deckButtons,
+#deckTools,
+#deckActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.deckTop {
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+.deckBadge {
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 5px;
+  padding: 3px 7px;
+  background: var(--tint);
+  color: var(--blue);
+}
+[data-state='missing'] .deckBadge,
+[data-state='linked'] .deckBadge {
+  color: var(--amber);
+  background: var(--amberbg);
+}
+[data-state='skipped'] .deckBadge {
+  color: var(--muted);
+  background: var(--paper);
+}
+#deckPicker .deckBody h3 {
+  font-size: 17px;
+  letter-spacing: -0.03em;
+  margin-bottom: 4px;
+}
+.deckButtons {
+  margin-top: 12px;
+}
+.deckButtons button {
+  min-height: 36px;
+  padding-inline: 12px;
+}
+.deckThumb {
+  width: 30%;
+  max-width: 195px;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  padding: 6px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+.deckThumb svg,
+.deckThumb canvas {
+  display: block;
+  width: 100%;
+  max-height: 138px;
+  object-fit: contain;
+}
+.deckThumb text {
+  font:
+    16px 'Segoe UI',
+    sans-serif;
+  fill: #40506a;
+}
+#deckPicker .issue,
+#deckPicker .deckCaution {
+  color: var(--amber);
+  overflow-wrap: anywhere;
+}
+#deckProgress {
+  border-radius: 8px;
+  background: #e5f6ee;
+  color: #135c3c;
+  padding: 12px 14px;
+  font-size: 14px;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+#deckTools:has(> :not([hidden])) {
+  margin: 12px 0;
+}
+#deckFilterBox {
+  font-size: 13px;
+  margin-left: auto;
+}
+#differencesOnly[aria-pressed='false'] {
+  background: #fff5e5;
+  border-color: #ecd4ad;
+  color: #7c4108;
+}
+#deckFilter {
+  width: auto;
+  padding: 6px;
+  font-size: 13px;
+}
+#deckFilterBox {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+}
+.deckThumb {
+  min-width: 0;
+}
+@media (max-width: 550px) {
+  #deckTools {
+    gap: 6px;
+  }
+  #deckTools button {
+    font-size: 12px;
+    padding: 3px 7px;
+    white-space: normal;
+  }
+}
+#deckActions {
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding: 14px 18px;
+  background: #edf3ff;
+  border: 1px solid #cdddfc;
+  border-radius: 13px;
+}
+#deckActions > div:first-child {
+  min-width: 0;
+  flex: 1 1 380px;
+}
+#deckActions p {
+  font-size: 13px;
+  margin-top: 3px;
+}
+#deckContext {
+  font-size: 14px;
+}
+#grid td[data-origin='cache'] input {
+  background: #eef6ff;
+  color: #14487d;
+}
+.deckBody .cellsMatch {
+  color: #1b664d;
+  font-weight: 550;
+}
+.deckMismatch {
+  border-radius: 7px;
+  padding: 9px 12px;
+  background: var(--amberbg);
+  margin: 9px 0;
+  color: #793804;
+}
+.deckMismatch summary {
+  font-weight: 600;
+}
+.deckMismatch table {
+  width: 100%;
+  margin: 8px 0;
+  font-size: 13px;
+  table-layout: fixed;
+  border-spacing: 0;
+  text-align: left;
+}
+.deckMismatch td,
+.deckMismatch th {
+  border-top: 1px solid #edd9bd;
+  padding: 5px 3px;
+  overflow-wrap: anywhere;
+}
+.deckMismatch td:first-child,
+.deckMismatch th:first-child {
+  width: 43%;
+}
+.dataChoice {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+.dataChoice button {
+  flex: 1;
+  font-weight: 550;
+  min-height: 36px;
+  padding: 4px 9px;
+}
+.dataChoice [aria-pressed='true'] {
+  color: #143ca8;
+  background: #edf3ff;
+  border-color: var(--blue);
+  box-shadow: inset 0 0 0 0.5px var(--blue);
+}
+.compareRow .deckBadge {
+  background: var(--amberbg);
+  color: var(--amber);
+}
+.compareRow .deckThumb {
+  width: 43%;
+  max-width: none;
+  padding: 12px 9px;
+  border: none;
+}
+.compareRow .deckThumb svg {
+  max-height: 190px;
+}
+.compareRow .deckThumb text {
+  font-size: 18px;
+}
+.compareRow .deckThumb .chartHeading {
+  font-weight: 600;
+  font-size: 21px;
+  fill: var(--ink);
+}
+.showing {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+  margin-top: 5px;
+}
+.compareRow .deckMismatch {
+  overflow-wrap: anywhere;
+}
+.deckMismatch td:not(:first-child) {
+  font-weight: 600;
+  font-family: var(--mono);
+}
+@media (max-width: 650px) {
+  .compareRow .deckThumb {
+    width: 100%;
+    padding: 0;
+    height: auto;
+  }
+  .compareRow .deckThumb svg {
+    height: 124px;
+  }
+  .compareRow .dataChoice button {
+    font-size: 12px;
+    padding-inline: 5px;
+    min-height: 38px;
+  }
+}
+@media (max-width: 374px) {
+  .compareRow .dataChoice button {
+    font-size: 11.5px;
+  }
+}
+@media (min-width: 811px) and (max-width: 1079px) {
+  .start .actions button {
+    padding-inline: 9px;
+    gap: 5px;
+    font-size: 13px;
+  }
+  .start .actions {
+    gap: 7px;
+  }
+  .local {
+    font-size: 11px;
+  }
+  #tryDeck {
+    font-size: 12px;
+  }
+  h1 {
+    font-size: clamp(31px, 3.95vw, 43px);
+  }
+}
+@media (max-width: 810px) {
+  .start {
+    display: grid;
+    gap: 2px;
+  }
+  .intro {
+    gap: 13px;
+  }
+  .intro p {
+    max-width: 600px;
+  }
+  #deckPicker .deckRow {
+    padding: 13px;
+  }
+  .deckButtons button {
+    padding-inline: 10px;
+  }
+}
+@media (max-width: 650px) {
+  .deckRow {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px !important;
+  }
+  .deckThumb {
+    max-width: 100%;
+    width: 100%;
+    height: 100px;
+    border: none;
+    padding: 0;
+  }
+  .deckThumb svg,
+  .deckThumb canvas {
+    height: 98px;
+  }
+  #deckPicker .content {
+    padding: 14px;
+  }
+  #deckPicker .deckBody h3 {
+    font-size: 16px;
+  }
+  #deckActions {
+    padding: 12px;
+  }
+  #deckActions button {
+    font-size: 13px;
+  }
+  .deckButtons button {
+    flex: 1;
+    min-height: 40px;
+  }
+}
+@media (max-width: 550px) {
+  .start {
+    display: flex;
+  }
+  .start .actions {
+    gap: 6px;
+  }
+  .start .actions button {
+    font-size: 13px;
+    padding-inline: 8px;
+    gap: 5px;
+  }
+  .start .local {
+    width: 100%;
+    font-size: 11.5px;
+  }
+  #tryDeck {
+    font-size: 12px;
+  }
+}
+@media (max-width: 430px) {
+  .start .actions .icon {
+    display: none;
+  }
+}
+@media (max-width: 374px) {
+  .start .actions button {
+    font-size: 12px;
+    padding-inline: 4px;
+  }
+  .start .local,
+  #tryDeck {
+    font-size: 10.5px;
+    gap: 3px;
+  }
+  .start .local .icon {
+    width: 12px;
+  }
+  #deckActions button {
+    font-size: 12px;
+    padding-inline: 7px;
+  }
+  .deckButtons button {
+    font-size: 12px;
+  }
+}

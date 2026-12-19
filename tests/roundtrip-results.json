@@ -1,0 +1,36 @@
+{
+  "split": "test",
+  "limit": null,
+  "groups": {
+    "single": {
+      "eligible": 661,
+      "drafts": 642,
+      "checked": 642,
+      "slots": 6665,
+      "gaps": 9
+    },
+    "accent": {
+      "eligible": 73,
+      "drafts": 60,
+      "checked": 60,
+      "slots": 387,
+      "gaps": 5
+    },
+    "group": {
+      "eligible": 188,
+      "drafts": 126,
+      "checked": 126,
+      "slots": 1970,
+      "gaps": 2
+    },
+    "line": {
+      "eligible": 86,
+      "drafts": 73,
+      "checked": 73,
+      "slots": 1315,
+      "gaps": 2
+    }
+  },
+  "sha256": "8f7ac9f9f18b6e454d46912614e605675205db0e85ecafa03c27f16c917e2893",
+  "unstyledSHA256": "edfafc171a0fe8458b8034ea8baca84929c7eba36d0e130028c9f00de4bacdc1"
+}

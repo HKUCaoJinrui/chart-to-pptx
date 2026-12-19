@@ -1,0 +1,15 @@
+{
+  "title": "Weekend trips by route",
+  "axis": "Month",
+  "unit": "Trips per day",
+  "source": "Illustrative data · riverside bike counters",
+  "kind": "column",
+  "plot": [95, 106, 1145, 506],
+  "range": [0, 100],
+  "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+  "series": [
+    {"name": "River trail", "color": "#2459DD"},
+    {"name": "Canal path", "pick": [210, 470]}
+  ],
+  "decimals": 0
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+.DS_Store
+~$*
+.agents/
+.claude/
+skills-lock.json
+/scan.json
+/chart.pptx
+/chart.xlsx
+/review.html
+

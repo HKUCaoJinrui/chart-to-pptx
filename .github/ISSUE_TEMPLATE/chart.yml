@@ -1,0 +1,31 @@
+name: Report a chart problem
+description: A missing value, an incorrect reading or a PowerPoint issue
+title: "Chart issue — "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use fictional numbers and a small example. An entire deck can contain notes, original pictures, hidden slides and links. You can often reproduce the issue with the files in examples/.
+  - type: dropdown
+    id: input
+    attributes:
+      label: What did you open?
+      options:
+        - Screenshot or paper figure
+        - PowerPoint with one or more chart pictures
+        - Native PowerPoint chart
+        - Table or saved review
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: What happened?
+      description: Include the chart type, a short sequence of steps and one expected and observed value. For a display issue, describe what moved.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Where did this happen?
+      placeholder: "Windows, Edge, PowerPoint desktop, or Node and Python versions"

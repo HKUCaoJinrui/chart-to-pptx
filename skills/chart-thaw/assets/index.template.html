@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Turn a chart screenshot into an editable PowerPoint chart with its own Excel workbook. Check the numbers against the picture in your browser.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'sha256-__HASH__'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>ChartThaw | Screenshot to editable PowerPoint chart</title>
+<meta property="og:title" content="ChartThaw | Screenshot to editable PowerPoint chart">
+<meta property="og:description" content="Change the March value from 38 to 72, then download the chart and edit it in PowerPoint.">
+<meta property="og:image" content="https://hkucaojinrui.github.io/chart-to-pptx/media/preview.png">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b50d9'/%3E%3Cpath d='M8 25V15M16 25V7M24 25V12' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
+<style>__CSS__</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#main" aria-label="ChartThaw">
+    <svg class="logo" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#184edc"/>
+      <g fill="#fff"><path d="M7 16h5v12H7zM15.5 8h5v20h-5zM24 19h5v9h-5z"/><circle cx="26.5" cy="13" r="2.7"/></g>
+    </svg>ChartThaw
+  </a>
+  <nav><a class="repoLink" href="https://github.com/HKUCaoJinrui/chart-to-pptx" target="_blank" rel="noopener noreferrer">GitHub</a><button type="button" class="flat" id="guideBtn"><i data-i="help"></i><span data-zh="使用指南">Quick guide</span></button>
+    <button type="button" class="flat" id="skillBtn"><i data-i="code"></i><span data-zh="安装技能">Install skill</span></button>
+    <button type="button" id="lang" class="flat" lang="zh-Hans">中文</button></nav>
+</div></header>
+<main class="wrap" id="main">
+  <section class="intro">
+    <div><h1 id="headline">Make that chart <em>editable.</em></h1>
+      <p data-zh="把截图里的图表放回 PowerPoint，右键就能改数据。每张图表都带一份 Excel 工作簿。">Turn a screenshot into a PowerPoint chart you can edit, with its own Excel workbook.</p>
+    </div>
+    <div class="start">
+      <div class="actions"><button id="load" class="primary"><i data-i="photo"></i><span data-zh="打开图片">Open image</span></button>
+        <button id="openDeck"><i data-i="upload"></i><span data-zh="打开 PPTX">Open PPTX</span></button>
+        <button id="paste"><i data-i="table"></i><span data-zh="粘贴表格">Paste table</span></button></div>
+      <div class="local"><i data-i="shield"></i><span data-zh="拖入文件或粘贴截图，图表留在本机。">Drop a file or paste a screenshot. Your files stay on this device.</span>
+      </div>
+    </div>
+  </section>
+  <section class="gallery" id="examples" aria-label="Examples">
+    <strong data-zh="试一试">Try an example</strong>
+    <button class="flat" id="tryRead"><i data-i="column"></i><span data-zh="自动读数">Read a screenshot</span></button>
+    <button class="flat" id="tryBatch"><i data-i="panel"></i><span data-zh="批量转换图表">Convert two pictures</span></button>
+    <button class="flat" id="tryPaper"><i data-i="target"></i><span data-zh="裁取论文图表">Crop a paper figure</span></button>
+    <button id="tryDeck" class="flat"><i data-i="chart"></i><span data-zh="恢复图表数据">Restore a chart</span></button>
+  </section>
+  <input type="file" id="deckFile" accept=".pptx,application/vnd.openxmlformats-officedocument.presentationml.presentation" hidden>
+  <input type="file" id="imageFile" accept="image/png,image/jpeg,image/webp" hidden>
+  <input type="file" id="tableFile" accept=".tsv,.csv,.json" hidden>
+  <section id="deckActions" hidden>
+    <div><b id="deckContext"></b><p id="copyNote"></p>
+      <label class="check" id="showPictureHeadingWrap" hidden><input type="checkbox" id="showPictureHeading"><span data-zh="在幻灯片上显示图表标题">Show chart title on slide</span></label>
+    </div>
+    <div class="actions">
+      <button id="backDeck" data-zh="返回文件">Back to deck</button>
+      <button id="saveDeck" class="primary"><i data-i="download"></i><span data-zh="保存整份副本">Save deck copy</span></button>
+    </div>
+  </section>
+  <div class="workbench" id="bench">
+    <div class="pair">
+      <section class="half left">
+        <div class="head">
+          <div class="paneltitle"><i data-i="photo"></i><h2 id="sourceName">rides.png</h2><span class="sample" id="sample" data-zh="示例">Sample</span></div>
+          <button id="adjust" class="light"><i data-i="sliders"></i><span data-zh="调整识别">Adjust trace</span></button>
+        </div>
+        <div class="source-stage">
+          <canvas id="source" width="1200" height="610" aria-label="Original chart with optional measurement markers"></canvas>
+          <div id="tableSource" hidden></div>
+        </div>
+        <div class="under">
+          <label id="showWrap" class="check"><input type="checkbox" id="showDots" checked><span data-zh="显示测量点">Show points</span></label>
+          <span id="resolution" class="mono"></span>
+        </div>
+      </section>
+      <section class="half right">
+        <div class="head">
+          <div class="paneltitle"><i data-i="panel"></i><h2 data-zh="可编辑图表">Editable chart</h2></div>
+          <div class="lookQuick" id="styleQuick"><select id="styleMode" aria-label="Chart style"></select><button type="button" id="styleEdit" aria-label="Adjust formatting"><i data-i="sliders"></i></button></div>
+          <div class="seg" id="kinds" role="group" aria-label="Output chart type"></div>
+        </div>
+        <div class="target-stage"><svg id="preview" role="img" aria-label="Chart preview" viewBox="0 0 570 290"></svg></div>
+        <div class="under">
+          <span id="summary" aria-live="polite"></span>
+          <button class="flat" id="details"><i data-i="pen"></i><span data-zh="图表设置">Chart options</span></button>
+        </div>
+      </section>
+      <span aria-hidden="true" class="arrow"><i data-i="arrow"></i></span>
+    </div>
+    <div id="lookGuide" class="lookGuide" hidden aria-live="polite"></div>
+    <div id="readReceipt" hidden></div>
+    <div class="numbers">
+      <div class="controls">
+        <div><h2 data-zh="核对数值">Check the numbers</h2><div class="hintline"><p id="tip" data-zh="琥珀色为估算值。点击单元格即可编辑。">Amber cells are estimates. Click any value to edit.</p><button type="button" class="flat" id="tryEdit" hidden></button><button type="button" class="flat" id="nextGap" aria-controls="grid" hidden></button></div></div>
+        <div class="actions">
+          <div class="more">
+            <button id="also" aria-expanded="false" aria-controls="menu"><span data-zh="Excel 等格式">Excel &amp; more</span><i data-i="down"></i></button>
+            <div id="menu" hidden><button data-format="xlsx" data-zh="Excel 图表 · .xlsx">Excel chart · .xlsx</button><button id="copyExcel" data-zh="复制到 Excel">Copy for Excel</button><button id="pasteRange" data-zh="粘贴更正值">Paste corrections</button><button id="chartOnly" data-format="image-slide" data-zh="原图比例单页 · PPTX">Chart only · PPTX</button><button id="compareBtn" data-zh="并排对照 · PPTX">Side by side · PPTX</button><button id="reviewBtn" data-zh="离线复核页 · HTML">Offline review · HTML</button><button data-format="csv" data-zh="带来源的 CSV">CSV with origins</button><button data-format="json" data-zh="图表数据 · JSON">Chart data · JSON</button><button id="imageSave" data-format="png" data-zh="原始图片 · PNG">Source image · PNG</button></div>
+          </div>
+          <button id="save" class="primary" data-format="pptx"><i data-i="download"></i><span data-zh="下载 PowerPoint">Download PowerPoint</span></button>
+        </div>
+      </div>
+      <div class="scroll" tabindex="0" aria-label="Editable values"><table id="grid"></table></div>
+      <div class="editstrip">
+        <div class="origin" id="originBar"><span id="cellName"></span>
+          <select id="cellOrigin" aria-label="Selected cell origin"></select>
+          <button id="restore" class="flat" hidden></button>
+          <button id="clearCell" class="flat" data-zh="设为空缺">Mark missing</button>
+        </div>
+        <div class="actions">
+          <button class="flat" id="undo"><i data-i="undo"></i><span data-zh="撤销">Undo</span></button>
+          <button class="flat" id="reset"><i data-i="replay"></i><span data-zh="重新载入示例">Load sample</span></button>
+        </div>
+      </div>
+      <div id="note" role="alert" hidden></div>
+    </div>
+  </div>
+  <div class="disclose">
+    <div><i data-i="chart"></i><p data-zh="在 PowerPoint 中右键单击图表，选择「编辑数据」。工作簿内有可编辑的 Chart 图表和记录数值来源的 Evidence 工作表。">In PowerPoint, right-click the chart and choose <strong>Edit Data</strong>. The workbook includes an editable Excel chart and an Evidence sheet with the origin of each value.</p></div>
+    <div><i data-i="target"></i><p data-zh="按像素读取的数值仅为估算值。请核对刻度和标签。需要精确数值时请粘贴原始表格。">Pixels give estimates. Check the scale and printed labels, especially on a cropped chart. Paste the source table when precision matters.</p></div>
+  </div>
+</main>
+<footer class="wrap"><a href="https://github.com/HKUCaoJinrui/chart-to-pptx" target="_blank" rel="noopener noreferrer">ChartThaw on GitHub</a><span data-zh="保存网页即可离线使用。">Save the HTML file to use it offline.</span></footer>
+<div id="drop" hidden><i data-i="upload"></i><strong data-zh="拖入演示文稿、图片或表格">Drop a deck, image or table here</strong></div>
+<div id="toast" role="status" hidden></div>
+
+<dialog id="deckPicker" aria-labelledby="deckTitle">
+  <div class="dialogHead"><div><h2 id="deckTitle"></h2><p id="deckStats"></p></div><button class="flat close" aria-label="Close"><i data-i="x"></i></button></div>
+  <div class="content">
+    <p id="deckNotice"></p>
+    <div id="deckTools">
+      <button id="differencesOnly" hidden class="light" aria-pressed="false"></button>
+      <button id="downloadDemo" hidden class="light"><i data-i="download"></i><span data-zh="下载练习文件">Download practice file</span></button>
+      <button id="readPictures" hidden class="primary"></button>
+      <button id="deckReport" hidden class="light"><i data-i="table"></i><span data-zh="导出核对表">Excel report</span></button>
+      <button id="batchRepair" hidden class="primary"></button>
+      <label id="deckFilterBox" hidden><span data-zh="显示">Show</span> <select id="deckFilter"></select></label>
+    </div>
+    <p role="alert" class="issue"></p>
+    <div id="deckList"></div>
+    <div id="deckProgress" role="status" hidden></div>
+    <p id="deckPrivacy" data-zh="仅在本机读取。副本保留整份演示文稿，包括未修改的链接、备注和原始图片。">Processed locally. The copy keeps the full deck, including notes, original pictures and other links.</p>
+  </div>
+</dialog>
+<dialog id="pictureList" aria-labelledby="pictureTitle">
+  <div class="dialogHead"><div><h2 id="pictureTitle" data-zh="核对图表图片">Review chart pictures</h2><p id="pictureStats" aria-live="polite"></p></div><button class="flat close" aria-label="Close"><i data-i="x"></i></button></div>
+  <div class="content">
+    <p class="planIntro" data-zh="查对每张原图的刻度、系列顺序和类别数。读数仅为估计。只会替换你勾选的图片，原件不变。">Check the scale, series order and category count against each picture. These are estimates. Select only the pictures to replace in the copy.</p>
+    <div id="pictureJobs"></div>
+    <p role="alert" class="issue"></p>
+  </div>
+  <div class="planFoot">
+    <button id="planBack" class="flat" data-zh="返回课件">Back to deck</button>
+    <button id="planExport" class="primary" disabled></button>
+  </div>
+</dialog>
+<dialog id="labelCheck" aria-labelledby="labelCheckTitle">
+ <div class="dialogHead"><h2 id="labelCheckTitle" data-zh="逐项核对类别">Check category labels</h2><button class="flat close" aria-label="Close"><i data-i="x"></i></button></div>
+ <div class="content">
+   <p data-zh="左侧为图片局部，右侧为可编辑标签。橙色标示较难辨认的文字。请核对所有标签，也可粘贴一列或一行名称。">Compare the image crops with the editable names. Amber flags mark uncertain readings. Check every label or paste a column or row of names.</p>
+   <div id="labelRows"></div>
+ </div>
+ <div class="planFoot">
+  <p id="labelInfo" role="alert" class="issue"></p>
+  <button class="primary" id="applyLabels" data-zh="应用标签">Apply labels</button>
+ </div>
+</dialog>
+<dialog id="panel" aria-labelledby="panelTitle">
+  <div class="dialogHead"><h2 id="panelTitle" data-zh="框选单幅图表">Select one figure</h2><button class="flat close" aria-label="Close"><i data-i="x"></i></button></div>
+  <div class="content">
+    <p id="cropCaption" data-zh="拖动框选图表。保留刻度和标签，排除相邻的图和图注。">Drag around one plot. Include its ticks and labels. Leave neighboring plots and captions out.</p>
+    <div class="cropStage"><canvas id="panelCanvas" width="1" height="1"></canvas></div>
+    <div class="cropBounds" id="cropBounds"></div>
+    <label class="citation"><span data-zh="来源">Source</span><input id="citation" maxlength="150"></label>
+    <p role="alert" class="issue"></p>
+    <div class="actions cropActions">
+      <button id="fullPanel" class="light" data-zh="全图">Full image</button>
+      <button id="manualPanel" data-zh="手动校准">Set scale</button>
+      <button id="autoPanel" class="primary" data-zh="读取所选区域">Read selection</button>
+    </div>
+  </div>
+</dialog>
+<dialog id="information"><div class="dialogHead"><h2></h2><button class="flat close" aria-label="Close"><i data-i="x"></i></button></div><div class="content"></div></dialog>
+<dialog id="appearance" aria-labelledby="appearanceTitle">
+  <div class="dialogHead">
+    <h2 id="appearanceTitle" data-zh="图表样式">Chart style</h2>
+    <button type="button" class="flat close" aria-label="Close"><i data-i="x"></i></button>
+  </div>
+  <div class="lookGrid">
+    <div class="lookStage">
+      <div id="designTabs" role="group" aria-label="Chart style">
+        <button type="button" data-look="faithful" data-zh="还原原图">Faithful</button>
+        <button type="button" data-look="polished" data-zh="美化">Polished</button>
+        <button type="button" data-look="template" data-zh="套用模板">Template</button>
+      </div>
+      <p id="designHelp"></p>
+      <div class="lookBoard">
+        <svg id="stylePreview" role="img" aria-label="Style preview" viewBox="0 0 570 290"></svg>
+        <canvas id="styleOriginal" aria-label="Original image" hidden></canvas>
+      </div>
+      <div class="lookInfo"><span id="styleInfo"></span><button class="flat" id="peek" data-zh="查看原图">Show original</button></div>
+      <div id="templateOptions" hidden>
+        <input type="file" hidden id="templateFile" accept=".pptx">
+        <div class="pickTemplate">
+          <button class="light" id="browseTemplate"><i data-i="upload"></i><span data-zh="选择 PPTX">Choose PPTX</span></button>
+          <button class="flat" id="demoTemplate" data-zh="用示例试试">Try a sample</button>
+          <button class="flat" id="linkedTemplate" data-zh="用当前文件">Use this deck</button>
+        </div>
+        <label for="templateChoice" id="templateNote"></label>
+        <select id="templateChoice"></select>
+        <p id="referenceBlurb"></p>
+      </div>
+      <p id="styleStatus" aria-live="polite"></p>
+    </div>
+    <div class="paintSettings">
+      <div class="lookField wide" id="styleTitleRow">
+        <label for="styleTitle" data-zh="请核对标题文字">Check the title text</label>
+        <input id="styleTitle" type="text" maxlength="96" autocomplete="off">
+        <label class="titleSwitch"><input type="checkbox" id="styleHeading"><span data-zh="在原图比例单页上显示标题">Show on the chart-only slide</span></label>
+      </div>
+      <div class="lookField wide"><label for="faceSelect" data-zh="字体">Font</label>
+        <div class="fontPair"><input id="faceSelect" type="text" list="faceList" autocomplete="off" maxlength="56"><input id="facePoints" aria-label="Label size in points" type="number" min="5" max="64" step="0.5"><small>pt</small></div>
+        <datalist id="faceList"></datalist>
+      </div>
+      <label class="lookField"><span data-zh="图例位置">Legend</span><select id="legendSide"></select></label>
+      <label class="lookField"><span data-zh="网格线">Gridlines</span><select id="styleGrid"></select></label>
+      <label class="lookField" id="markerField"><span data-zh="标记">Markers</span><select id="styleMarker"></select></label>
+      <label class="lookField" id="strokeField"><span data-zh="线宽（磅）">Line width (pt)</span><input id="styleStroke" type="number" min="0.35" max="16" step=".05"></label>
+      <label class="lookField" id="gapField"><span data-zh="分类间距 (%)">Gap width (%)</span><input id="styleGap" type="number" min="0" max="500" step="1"></label>
+      <label class="lookField" id="overlapField"><span data-zh="重叠 (%)">Overlap (%)</span><input id="styleOverlap" type="number" min="-100" max="100" step="1"></label>
+      <label class="lookField wide" id="placementField"><span data-zh="折线点的位置">Line placement</span><select id="stylePlacement"></select></label>
+      <label class="lookField wide"><span data-zh="数值轴">Value axis</span><select id="axisChoice"></select></label>
+      <div class="boundsRow wide" id="tickInputs">
+        <label class="lookField"><span data-zh="最小值">Min</span><input type="number" id="scaleLo" step="any"></label>
+        <label class="lookField"><span data-zh="最大值">Max</span><input type="number" id="scaleHi" step="any"></label>
+        <label class="lookField"><span data-zh="步长">Step</span><input type="number" id="scaleStep" step="any"></label>
+      </div>
+      <p id="axisNote" class="wide"></p>
+      <div class="wide" id="styleSeries"></div>
+    </div>
+  </div>
+  <div class="lookFoot">
+    <p role="alert" class="issue"></p>
+    <button class="flat" id="resetAppearance" data-zh="重置样式">Reset style</button>
+    <button class="primary" id="applyAppearance" data-zh="应用样式">Apply style</button>
+  </div>
+</dialog>
+<dialog id="comparison">
+  <div class="dialogHead"><h2 data-zh="并排对照">Compare in PowerPoint</h2><button class="flat close" aria-label="Close"><i data-i="x"></i></button></div>
+  <div class="content fields">
+    <p data-zh="同一页左边放原图，右边放可以修改数据的图表。">Get one slide with the original image on the left and the editable chart on the right.</p>
+    <p data-zh="这份文件包含完整图片。分享前，请检查图表外的文字和其他敏感信息。只需要可编辑图表时，请使用「下载 PowerPoint」。">This includes the whole picture. Check the margins for sensitive details before sharing. Use Download PowerPoint for the chart alone.</p>
+    <p role="alert" class="issue"></p>
+    <button class="primary" id="saveComparison" data-zh="下载对照幻灯片">Download comparison</button>
+  </div>
+</dialog>
+<dialog id="review">
+  <div class="dialogHead"><h2 data-zh="保存离线复核页">Save an offline review</h2><button class="flat close" aria-label="Close"><i data-i="x"></i></button></div>
+  <div class="content fields">
+    <p data-zh="在浏览器打开这一个 HTML 文件，即可继续修改、核对并导出图表。文件保存在本机。">Save one HTML file. Open it in a browser to check the numbers, make edits and export the chart.</p>
+    <p data-zh="包含当前数值、名称、标题、来源说明和每个数值的来源类型。不含撤销历史。">Includes the current values, labels, titles, source note and origin of each value. Undo history stays out.</p>
+    <div id="includeOption">
+      <label class="check"><input type="checkbox" id="includeImage"><span data-zh="附上完整图片和最初的测量记录">Include the full image and original measurements</span></label>
+      <p data-zh="图表外的内容也会保存。请先检查边缘的文字和其他敏感信息。">This includes everything outside the plot. Check the margins for names or other sensitive details.</p>
+    </div>
+    <p role="alert" class="issue"></p>
+    <button class="primary" id="saveReview" data-zh="下载复核页">Download review</button>
+  </div>
+</dialog>
+<dialog id="copyFallback" aria-labelledby="copyTitle">
+  <div class="dialogHead"><h2 id="copyTitle" data-zh="复制到 Excel">Copy for Excel</h2><button class="flat close" aria-label="Close"><i data-i="x"></i></button></div>
+  <div class="content fields">
+    <p data-zh="请复制选中的表格，然后在 Excel 中粘贴。若需完整保留标签和来源，请下载 Excel 工作簿。">Copy the selected table and paste it into Excel. Download the workbook to keep exact labels and cell origins.</p>
+    <textarea id="copyText" rows="7" readonly wrap="off" aria-label="Table for Excel"></textarea>
+  </div>
+</dialog>
+<dialog id="bulk" aria-labelledby="bulkTitle">
+  <div class="dialogHead"><h2 id="bulkTitle" data-zh="粘贴更正值">Paste corrections</h2><button class="flat close" aria-label="Close"><i data-i="x"></i></button></div>
+  <div class="content fields">
+    <p data-zh="粘贴 Excel 中的一块数值，每行一个类别，每列一个系列。也可粘贴含原表头、行序不变的完整表格。请保留百分号。空白单元格会清除原值。">Paste values from Excel, one category per row and one series per column. Or paste the full table with its original headings and order. Keep each % sign. Empty cells clear values.</p>
+    <p id="bulkStart"></p>
+    <textarea id="bulkText" spellcheck="false" rows="4" wrap="off" aria-label="Corrected numbers"></textarea>
+    <label class="check"><input type="checkbox" id="transpose"><span data-zh="交换行列，每行一个系列">Switch rows and columns · one series per row</span></label>
+    <p role="alert" class="issue"></p>
+    <div class="scroll" id="differences" hidden tabindex="0">
+      <table>
+        <thead><tr><th data-zh="类别">Category</th><th data-zh="系列">Series</th><th data-zh="原值">Before</th><th data-zh="新值">After</th></tr></thead>
+        <tbody id="bulkRows"></tbody>
+      </table>
+    </div>
+    <div class="planFoot">
+      <p id="bulkCount" role="status"></p>
+      <button class="primary" id="applyRange" data-zh="应用更改" disabled>Apply changes</button>
+    </div>
+  </div>
+</dialog>
+<dialog id="importer">
+  <div class="dialogHead"><h2 data-zh="导入表格">Import a table</h2><button class="flat close" aria-label="Close"><i data-i="x"></i></button></div>
+  <div class="content fields">
+    <p data-zh="首列为类别，首行为系列名。请使用小数点。百分数表格请给所有数值加 %，空缺请留空。">Use the first column for categories and the first row for series names. Use decimal points. For percentages, include % on every value. Leave missing cells blank.</p>
+    <textarea id="textTable" rows="7" spellcheck="false" placeholder="Month,River trail,Canal path&#10;Jan,35,49&#10;Feb,44,53" aria-label="Comma-separated or tab-separated values"></textarea>
+    <div class="formrow"><label><span data-zh="数值来源">Values from</span><select id="importOrigin"></select></label><label><span data-zh="图表类型">Chart type</span><select id="importKind"></select></label></div>
+    <div class="formrow"><label><span data-zh="标题">Title</span><input id="importTitle" maxlength="96"></label><label><span data-zh="单位（可选）">Unit (optional)</span><input id="importUnit" maxlength="28"></label></div>
+    <label><span data-zh="来源说明">Source note</span><input id="importSource" maxlength="150"></label>
+    <p role="alert" class="issue"></p>
+    <div class="actions apart"><button id="openTable">CSV / TSV / JSON</button><button class="primary" id="useTable" data-zh="导入">Use table</button></div>
+  </div>
+</dialog>
+<dialog id="meta">
+  <div class="dialogHead"><h2 data-zh="图表信息">Chart details</h2><button class="flat close" aria-label="Close"><i data-i="x"></i></button></div>
+  <div class="content fields">
+    <label><span data-zh="标题">Chart title</span><input id="title" maxlength="96"></label>
+    <div class="formrow"><label><span data-zh="类别或 X 轴名称">Category or X header</span><input id="axis" maxlength="60"></label>
+    <label><span data-zh="单位（可选）">Unit (optional)</span><input id="unit" maxlength="28"></label></div>
+    <label><span data-zh="来源说明">Source note</span><input id="credit" maxlength="150"></label>
+    <div class="metaOptions"><label class="check"><input type="checkbox" id="showLegend"><span data-zh="显示图例">Show legend</span></label>
+    <label class="check" id="valueOption"><input type="checkbox" id="showValues"><span data-zh="显示数据标签">Show data labels</span></label></div>
+    <p data-zh="单位仅用于显示。自动读取的百分数已经转换为小数。粘贴表格时请保留每个百分号。">The unit is a label. Automatic readings store percentages as fractions. Keep each % sign when pasting a table.</p>
+    <p role="alert" class="issue"></p>
+    <button class="primary" id="useMeta" data-zh="应用">Apply</button>
+  </div>
+</dialog>
+<dialog id="trace">
+  <div class="dialogHead"><h2 data-zh="从图片量取数值">Trace a chart</h2><button class="flat close" aria-label="Close"><i data-i="x"></i></button></div>
+  <div class="readTools"><button id="autoTrace" class="primary" data-zh="自动读取">Read automatically</button><button id="cropTrace" class="light" data-zh="选择区域">Crop figure</button><p data-zh="自动读取线性刻度的彩色柱形图和部分折线图。请核对结果，也可在下方手动校准。">Try colored bars and simple lines on a linear scale. Check the estimates or set the scale below.</p></div>
+  <div class="content tracer">
+    <div>
+      <div class="formrow edge"><span id="fileCaption"></span><button id="guess" class="light"><i data-i="replay"></i><span data-zh="自动定位网格">Find grid</span></button></div>
+      <div id="sourceBox"><canvas width="800" height="440" id="calibration" aria-label="Drag the four plot corners"></canvas></div>
+      <p id="calHint" aria-live="polite"></p>
+      <details><summary data-zh="精确位置和颜色容差">Pixel bounds &amp; tolerance</summary>
+        <div class="formrow">
+          <label><span data-zh="左">Left</span><input type="number" id="edge0"></label>
+          <label><span data-zh="上">Top</span><input type="number" id="edge1"></label>
+          <label><span data-zh="右">Right</span><input type="number" id="edge2"></label>
+          <label><span data-zh="下">Bottom</span><input type="number" id="edge3"></label>
+        </div>
+        <div class="formrow"><label><span data-zh="颜色容差">Color tolerance</span><input type="number" min="0" max="115" id="tol" value="44"></label>
+        <label><span data-zh="小数位">Decimal places</span><input type="number" min="0" max="8" id="digits" placeholder="Auto"></label></div>
+      </details>
+    </div>
+    <div class="fields">
+      <label><span data-zh="原图类型">Source chart</span><select id="scanKind"></select></label>
+      <label id="linePlacementRow" hidden><span data-zh="折线采样位置">Line sample positions</span>
+        <select id="linePlacement">
+          <option value="ends" data-zh="首尾点对齐蓝框两侧">First and last at the edges</option>
+          <option value="centers" data-zh="各类别居中（两侧留白）">Centered in each category</option>
+          <option value="fixed" data-zh="保留已有采样位置">Keep existing positions</option>
+        </select>
+      </label>
+      <p id="scaleHint"></p>
+      <div class="formrow">
+        <label><span id="lowName">Bottom tick</span><input type="number" step="any" id="low" placeholder="0"></label>
+        <label><span id="highName">Top tick</span><input type="number" step="any" id="high" placeholder="100"></label>
+      </div>
+      <label class="check"><input type="checkbox" id="internal"><span data-zh="用绘图区内的两个刻度校准">Use two ticks inside the plot</span></label>
+      <div class="formrow" id="tickRow" hidden>
+        <label><span data-zh="低值位置（像素）">Low position (px)</span><input id="tickLow" type="number" step="any"></label>
+        <label><span data-zh="高值位置（像素）">High position (px)</span><input id="tickHigh" type="number" step="any"></label>
+      </div>
+      <label><span data-zh="按顺序填写标签，用逗号分隔">Labels in order, separated by commas</span>
+        <input id="categories" autocomplete="off" placeholder="Jan, Feb, Mar, Apr"></label>
+      <div class="formrow edge"><strong data-zh="每个系列选一种颜色">One color per series</strong><button class="flat" id="plus" data-zh="＋ 添加">+ Add</button></div>
+      <div id="colors" class="fields"></div>
+      <div id="suggested"></div>
+      <p role="alert" class="issue"></p>
+      <button id="doScan" data-zh="测量并核对">Trace &amp; review</button>
+      <p data-zh="仅支持线性刻度和等距类别。此操作会重新测量并替换当前表格，可撤销。">Linear scales and equally spaced categories only. Tracing replaces the current table. You can undo it.</p>
+    </div>
+  </div>
+</dialog>
+<div id="initial" data-chart="__REVIEW__" data-image="__BITMAP__" hidden></div>
+<script>__SCRIPT__</script>
+</body></html>
+

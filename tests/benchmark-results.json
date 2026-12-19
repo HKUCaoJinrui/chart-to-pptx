@@ -1,0 +1,219 @@
+{
+  "firstSeed": 1701,
+  "runs": 10,
+  "renderer": "Matplotlib 3.10.3",
+  "rangeWidth": 100,
+  "total": {
+    "charts": 960,
+    "expectedMarks": 9900,
+    "measuredMarks": 9874,
+    "truthGaps": 660,
+    "filledGaps": 0,
+    "meanAbsError": 0.1209,
+    "maxAbsError": 1.861,
+    "overOneUnit": 10,
+    "missedCharts": 0
+  },
+  "seeds": {
+    "1701": {
+      "charts": 96,
+      "expectedMarks": 990,
+      "measuredMarks": 988,
+      "truthGaps": 66,
+      "filledGaps": 0,
+      "meanAbsError": 0.1243,
+      "maxAbsError": 1.306,
+      "overOneUnit": 2,
+      "missedCharts": 0
+    },
+    "1702": {
+      "charts": 96,
+      "expectedMarks": 990,
+      "measuredMarks": 988,
+      "truthGaps": 66,
+      "filledGaps": 0,
+      "meanAbsError": 0.1231,
+      "maxAbsError": 1.287,
+      "overOneUnit": 1,
+      "missedCharts": 0
+    },
+    "1703": {
+      "charts": 96,
+      "expectedMarks": 990,
+      "measuredMarks": 985,
+      "truthGaps": 66,
+      "filledGaps": 0,
+      "meanAbsError": 0.1229,
+      "maxAbsError": 0.88,
+      "overOneUnit": 0,
+      "missedCharts": 0
+    },
+    "1704": {
+      "charts": 96,
+      "expectedMarks": 990,
+      "measuredMarks": 987,
+      "truthGaps": 66,
+      "filledGaps": 0,
+      "meanAbsError": 0.1215,
+      "maxAbsError": 1.861,
+      "overOneUnit": 1,
+      "missedCharts": 0
+    },
+    "1705": {
+      "charts": 96,
+      "expectedMarks": 990,
+      "measuredMarks": 990,
+      "truthGaps": 66,
+      "filledGaps": 0,
+      "meanAbsError": 0.1158,
+      "maxAbsError": 1.185,
+      "overOneUnit": 1,
+      "missedCharts": 0
+    },
+    "1706": {
+      "charts": 96,
+      "expectedMarks": 990,
+      "measuredMarks": 988,
+      "truthGaps": 66,
+      "filledGaps": 0,
+      "meanAbsError": 0.1178,
+      "maxAbsError": 0.722,
+      "overOneUnit": 0,
+      "missedCharts": 0
+    },
+    "1707": {
+      "charts": 96,
+      "expectedMarks": 990,
+      "measuredMarks": 988,
+      "truthGaps": 66,
+      "filledGaps": 0,
+      "meanAbsError": 0.1245,
+      "maxAbsError": 1.676,
+      "overOneUnit": 2,
+      "missedCharts": 0
+    },
+    "1708": {
+      "charts": 96,
+      "expectedMarks": 990,
+      "measuredMarks": 986,
+      "truthGaps": 66,
+      "filledGaps": 0,
+      "meanAbsError": 0.1237,
+      "maxAbsError": 1.602,
+      "overOneUnit": 3,
+      "missedCharts": 0
+    },
+    "1709": {
+      "charts": 96,
+      "expectedMarks": 990,
+      "measuredMarks": 986,
+      "truthGaps": 66,
+      "filledGaps": 0,
+      "meanAbsError": 0.1185,
+      "maxAbsError": 0.806,
+      "overOneUnit": 0,
+      "missedCharts": 0
+    },
+    "1710": {
+      "charts": 96,
+      "expectedMarks": 990,
+      "measuredMarks": 988,
+      "truthGaps": 66,
+      "filledGaps": 0,
+      "meanAbsError": 0.1168,
+      "maxAbsError": 0.806,
+      "overOneUnit": 0,
+      "missedCharts": 0
+    }
+  },
+  "groups": {
+    "column-png": {
+      "charts": 120,
+      "expectedMarks": 1350,
+      "measuredMarks": 1350,
+      "truthGaps": 90,
+      "filledGaps": 0,
+      "meanAbsError": 0.0827,
+      "maxAbsError": 0.259,
+      "overOneUnit": 0,
+      "missedCharts": 0
+    },
+    "column-jpeg70": {
+      "charts": 120,
+      "expectedMarks": 1350,
+      "measuredMarks": 1350,
+      "truthGaps": 90,
+      "filledGaps": 0,
+      "meanAbsError": 0.1872,
+      "maxAbsError": 0.722,
+      "overOneUnit": 0,
+      "missedCharts": 0
+    },
+    "bar-png": {
+      "charts": 120,
+      "expectedMarks": 1350,
+      "measuredMarks": 1350,
+      "truthGaps": 90,
+      "filledGaps": 0,
+      "meanAbsError": 0.0539,
+      "maxAbsError": 0.216,
+      "overOneUnit": 0,
+      "missedCharts": 0
+    },
+    "bar-jpeg70": {
+      "charts": 120,
+      "expectedMarks": 1350,
+      "measuredMarks": 1350,
+      "truthGaps": 90,
+      "filledGaps": 0,
+      "meanAbsError": 0.1371,
+      "maxAbsError": 0.714,
+      "overOneUnit": 0,
+      "missedCharts": 0
+    },
+    "line-png": {
+      "charts": 120,
+      "expectedMarks": 1350,
+      "measuredMarks": 1342,
+      "truthGaps": 90,
+      "filledGaps": 0,
+      "meanAbsError": 0.1645,
+      "maxAbsError": 1.861,
+      "overOneUnit": 8,
+      "missedCharts": 0
+    },
+    "line-jpeg70": {
+      "charts": 120,
+      "expectedMarks": 1350,
+      "measuredMarks": 1332,
+      "truthGaps": 90,
+      "filledGaps": 0,
+      "meanAbsError": 0.1711,
+      "maxAbsError": 1.287,
+      "overOneUnit": 2,
+      "missedCharts": 0
+    },
+    "dots-png": {
+      "charts": 120,
+      "expectedMarks": 900,
+      "measuredMarks": 900,
+      "truthGaps": 60,
+      "filledGaps": 0,
+      "meanAbsError": 0.0673,
+      "maxAbsError": 0.216,
+      "overOneUnit": 0,
+      "missedCharts": 0
+    },
+    "dots-jpeg70": {
+      "charts": 120,
+      "expectedMarks": 900,
+      "measuredMarks": 900,
+      "truthGaps": 60,
+      "filledGaps": 0,
+      "meanAbsError": 0.0694,
+      "maxAbsError": 0.267,
+      "overOneUnit": 0,
+      "missedCharts": 0
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Weekend arrivals",
+  "axis": "District",
+  "unit": "Arrivals",
+  "source": "Fictional demonstration. Five values measured from a PowerPoint screenshot after manual calibration.",
+  "kind": "line",
+  "plot": [
+    84,
+    83,
+    1045,
+    536
+  ],
+  "range": [
+    0,
+    100
+  ],
+  "labels": [
+    "East",
+    "West",
+    "North",
+    "South",
+    "Central"
+  ],
+  "series": [
+    {
+      "name": "Arrivals",
+      "color": "#4A7EBB"
+    }
+  ],
+  "decimals": 1,
+  "xPixels": [
+    180,
+    372,
+    565,
+    757,
+    949
+  ]
+}

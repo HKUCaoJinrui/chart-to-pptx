@@ -1,0 +1,170 @@
+{
+  "title": "Weekend trips by route",
+  "kind": "column",
+  "axis": "Month",
+  "unit": "Trips per day",
+  "source": "Illustrative data · riverside bike counters",
+  "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+  ],
+  "series": [
+    {
+      "name": "River trail",
+      "color": "#2459DD",
+      "values": [
+        29,
+        45,
+        38,
+        65,
+        59,
+        89
+      ],
+      "origins": [
+        "estimate",
+        "estimate",
+        "estimate",
+        "estimate",
+        "estimate",
+        "estimate"
+      ]
+    },
+    {
+      "name": "Canal path",
+      "color": "#EC692F",
+      "values": [
+        17,
+        26,
+        52,
+        41,
+        37,
+        58
+      ],
+      "origins": [
+        "estimate",
+        "estimate",
+        "estimate",
+        "estimate",
+        "estimate",
+        "estimate"
+      ]
+    }
+  ],
+  "scan": {
+    "method": "column",
+    "width": 1200,
+    "height": 610,
+    "plot": [
+      95,
+      106,
+      1145,
+      506
+    ],
+    "range": [
+      0,
+      100
+    ],
+    "unitsPerPixel": 0.25,
+    "decimals": 0,
+    "tolerance": 44,
+    "colors": [
+      "#2459DD",
+      "#EC692F"
+    ],
+    "traces": [
+      [
+        {
+          "xy": [
+            152,
+            390
+          ],
+          "measured": 29
+        },
+        {
+          "xy": [
+            327,
+            326
+          ],
+          "measured": 45
+        },
+        {
+          "xy": [
+            502,
+            354
+          ],
+          "measured": 38
+        },
+        {
+          "xy": [
+            677,
+            246
+          ],
+          "measured": 65
+        },
+        {
+          "xy": [
+            852,
+            270
+          ],
+          "measured": 59
+        },
+        {
+          "xy": [
+            1027,
+            150
+          ],
+          "measured": 89
+        }
+      ],
+      [
+        {
+          "xy": [
+            214,
+            438
+          ],
+          "measured": 17
+        },
+        {
+          "xy": [
+            389,
+            402
+          ],
+          "measured": 26
+        },
+        {
+          "xy": [
+            564,
+            298
+          ],
+          "measured": 52
+        },
+        {
+          "xy": [
+            739,
+            342
+          ],
+          "measured": 41
+        },
+        {
+          "xy": [
+            914,
+            358
+          ],
+          "measured": 37
+        },
+        {
+          "xy": [
+            1089,
+            274
+          ],
+          "measured": 58
+        }
+      ]
+    ],
+    "sha256": "7c617a515ca665bf183d8c71ff18a7f324805e8eedc3dcbb96c7b7e9aab3c28a"
+  }
+}

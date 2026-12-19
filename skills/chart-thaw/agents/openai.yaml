@@ -1,0 +1,7 @@
+interface:
+  display_name: "ChartThaw"
+  short_description: "Match a screenshot in editable PowerPoint and Excel charts"
+  default_prompt: "Use $chart-thaw to rebuild the chart in this screenshot or deck as a native PowerPoint chart. Match the original layout, colors and scale. Include the Excel data, keep any existing notes and flag uncertain readings."
+  icon_small: "./assets/mark.svg"
+  icon_large: "./assets/mark.svg"
+  brand_color: "#184EDC"

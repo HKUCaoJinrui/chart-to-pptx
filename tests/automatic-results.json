@@ -1,0 +1,112 @@
+{
+  "seed": 5721,
+  "runs": 4,
+  "byType": {
+    "column-png": {
+      "images": 48,
+      "expected": 540,
+      "gaps": 36,
+      "aligned": 48,
+      "labels": 48,
+      "read": 540,
+      "withinOne": 540,
+      "overFive": 0,
+      "allNumbers": 48,
+      "complete": 48,
+      "gapKept": 36
+    },
+    "charts": {
+      "images": 288,
+      "expected": 3240,
+      "gaps": 216,
+      "aligned": 288,
+      "labels": 288,
+      "read": 3231,
+      "withinOne": 3224,
+      "overFive": 0,
+      "allNumbers": 276,
+      "complete": 276,
+      "gapKept": 216,
+      "missing": 9
+    },
+    "column-rgba": {
+      "images": 48,
+      "expected": 540,
+      "gaps": 36,
+      "aligned": 48,
+      "labels": 48,
+      "read": 540,
+      "withinOne": 534,
+      "overFive": 0,
+      "allNumbers": 46,
+      "complete": 46,
+      "gapKept": 36
+    },
+    "bar-png": {
+      "images": 48,
+      "expected": 540,
+      "gaps": 36,
+      "aligned": 48,
+      "labels": 48,
+      "read": 540,
+      "withinOne": 540,
+      "overFive": 0,
+      "allNumbers": 48,
+      "complete": 48,
+      "gapKept": 36
+    },
+    "bar-rgba": {
+      "images": 48,
+      "expected": 540,
+      "gaps": 36,
+      "aligned": 48,
+      "labels": 48,
+      "read": 540,
+      "withinOne": 539,
+      "overFive": 0,
+      "allNumbers": 47,
+      "complete": 47,
+      "gapKept": 36
+    },
+    "line-png": {
+      "images": 48,
+      "expected": 540,
+      "gaps": 36,
+      "aligned": 48,
+      "labels": 48,
+      "read": 536,
+      "withinOne": 536,
+      "overFive": 0,
+      "allNumbers": 44,
+      "complete": 44,
+      "gapKept": 36,
+      "missing": 4
+    },
+    "line-rgba": {
+      "images": 48,
+      "expected": 540,
+      "gaps": 36,
+      "aligned": 48,
+      "labels": 48,
+      "read": 535,
+      "withinOne": 535,
+      "overFive": 0,
+      "allNumbers": 43,
+      "complete": 43,
+      "gapKept": 36,
+      "missing": 5
+    },
+    "dots-png": {
+      "images": 48,
+      "manual": 48
+    },
+    "control": {
+      "images": 96,
+      "manual": 96
+    },
+    "dots-rgba": {
+      "images": 48,
+      "manual": 48
+    }
+  }
+}

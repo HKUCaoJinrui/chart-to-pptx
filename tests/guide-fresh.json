@@ -1,0 +1,58 @@
+{
+  "firstSeed": 4127,
+  "runs": 8,
+  "renderer": "Matplotlib 3.10.3",
+  "total": {
+    "images": 768,
+    "rectangleWithin2px": 766,
+    "initialColorsMatch": 768,
+    "both": 766,
+    "largestEdgeError": 23
+  },
+  "groups": {
+    "png": {
+      "images": 384,
+      "rectangleWithin2px": 383,
+      "initialColorsMatch": 384,
+      "both": 383,
+      "largestEdgeError": 23
+    },
+    "jpeg70": {
+      "images": 384,
+      "rectangleWithin2px": 383,
+      "initialColorsMatch": 384,
+      "both": 383,
+      "largestEdgeError": 23
+    }
+  },
+  "types": {
+    "column": {
+      "images": 192,
+      "rectangleWithin2px": 192,
+      "initialColorsMatch": 192,
+      "both": 192,
+      "largestEdgeError": 2
+    },
+    "bar": {
+      "images": 192,
+      "rectangleWithin2px": 192,
+      "initialColorsMatch": 192,
+      "both": 192,
+      "largestEdgeError": 2
+    },
+    "line": {
+      "images": 192,
+      "rectangleWithin2px": 190,
+      "initialColorsMatch": 192,
+      "both": 190,
+      "largestEdgeError": 23
+    },
+    "dots": {
+      "images": 192,
+      "rectangleWithin2px": 192,
+      "initialColorsMatch": 192,
+      "both": 192,
+      "largestEdgeError": 1
+    }
+  }
+}

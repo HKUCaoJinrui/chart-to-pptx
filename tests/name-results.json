@@ -1,0 +1,220 @@
+{
+  "original": {
+    "language": "zh-Hans-CN",
+    "cases": [
+      {
+        "face": "msyh.ttc",
+        "bar": true,
+        "dpi": 144,
+        "sha256": "7463c365d831b46d017e13abb15f387b194ea626062d09a3a4326fe692e1351e",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 5,
+        "baseline": 0,
+        "imported": 5,
+        "allNumbers": true
+      },
+      {
+        "face": "msyh.ttc",
+        "bar": false,
+        "dpi": 108,
+        "sha256": "f99a567e53e3b27c14570532b45ab82c0ff83bdb1376e6936b91b61ae229f01c",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 4,
+        "baseline": 0,
+        "imported": 4,
+        "allNumbers": true
+      },
+      {
+        "face": "Deng.ttf",
+        "bar": true,
+        "dpi": 144,
+        "sha256": "2707c0bee165bcad70455065a021fc045475bed21ab6fa2080a12543fe462138",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 5,
+        "baseline": 0,
+        "imported": 5,
+        "allNumbers": true
+      },
+      {
+        "face": "Deng.ttf",
+        "bar": false,
+        "dpi": 108,
+        "sha256": "214415d0fec901ce995537eb4d0724d27c89a0567047054ea5f8f7ca6ce0ad42",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 5,
+        "baseline": 0,
+        "imported": 5,
+        "allNumbers": true
+      },
+      {
+        "face": "simhei.ttf",
+        "bar": true,
+        "dpi": 144,
+        "sha256": "b22ff5c243e856459537e1910be9036543db6f11e3802c795d1f7686670955b9",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 5,
+        "baseline": 0,
+        "imported": 5,
+        "allNumbers": true
+      },
+      {
+        "face": "simhei.ttf",
+        "bar": false,
+        "dpi": 108,
+        "sha256": "7fb1139fc35b01449e4423cee64a79ebaf3058ad773b70031547d1ca5e4f15f7",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 5,
+        "baseline": 0,
+        "imported": 5,
+        "allNumbers": true
+      },
+      {
+        "face": "simsun.ttc",
+        "bar": true,
+        "dpi": 144,
+        "sha256": "b85f198c90ef8e334afa71f411c794f43a363101bfdc3a1675b8647a352981ee",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 5,
+        "baseline": 0,
+        "imported": 5,
+        "allNumbers": true
+      },
+      {
+        "face": "simsun.ttc",
+        "bar": false,
+        "dpi": 108,
+        "sha256": "346ff3aa44f8b88c985e3edc963f9c2d074647b7117ee54feaa08a5079c2d50a",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 5,
+        "baseline": 0,
+        "imported": 5,
+        "allNumbers": true
+      }
+    ],
+    "totals": {
+      "expected": 40,
+      "baseline": 0,
+      "imported": 39,
+      "windows": 39,
+      "pdf": 40,
+      "allNumbers": 8
+    }
+  },
+  "extra": {
+    "language": "zh-Hans-CN",
+    "cases": [
+      {
+        "face": "msyhl.ttc",
+        "bar": true,
+        "dpi": 144,
+        "sha256": "e4ff3cdf3ce93def014771a651756fe91935d694e78e78898916365d7bd771d8",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 5,
+        "baseline": 0,
+        "imported": 5,
+        "allNumbers": true
+      },
+      {
+        "face": "msyhl.ttc",
+        "bar": false,
+        "dpi": 108,
+        "sha256": "10b37cdc5567433e904037756f935805a24f58fb4b8950e1ceec028a1b2eaf92",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 5,
+        "baseline": 0,
+        "imported": 5,
+        "allNumbers": true
+      },
+      {
+        "face": "Dengb.ttf",
+        "bar": true,
+        "dpi": 144,
+        "sha256": "29ff2fcbd6ce7a7a021d0d5ca8696ce4cb8911cfbb87594dfe02e21df4f15878",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 5,
+        "baseline": 0,
+        "imported": 5,
+        "allNumbers": true
+      },
+      {
+        "face": "Dengb.ttf",
+        "bar": false,
+        "dpi": 108,
+        "sha256": "6e1c5f1395625397facdb848ee47c2302d3385e042f08d98e1f36b3cb02b7036",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 5,
+        "baseline": 0,
+        "imported": 5,
+        "allNumbers": true
+      },
+      {
+        "face": "simfang.ttf",
+        "bar": true,
+        "dpi": 144,
+        "sha256": "2c30af79d58cd1d54f5349006b2edaa2dc216c6327c96ed9af53f2437aa8f8b4",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 5,
+        "baseline": 0,
+        "imported": 5,
+        "allNumbers": true
+      },
+      {
+        "face": "simfang.ttf",
+        "bar": false,
+        "dpi": 108,
+        "sha256": "472bfb25bfd136b6dd1a8e8023cfb12a5909268dd9014b39655b1da20d1fb0b1",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 5,
+        "baseline": 0,
+        "imported": 5,
+        "allNumbers": true
+      },
+      {
+        "face": "simkai.ttf",
+        "bar": true,
+        "dpi": 144,
+        "sha256": "1f50a053429dd784a96b303e1cd942c2b5e3e929d81c902b48c5416e2d4b78bd",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 5,
+        "baseline": 0,
+        "imported": 5,
+        "allNumbers": true
+      },
+      {
+        "face": "simkai.ttf",
+        "bar": false,
+        "dpi": 108,
+        "sha256": "ebe88e2099ccd443861e452047d6a66b1fb9a02405ca113729346a07cf2d9c72",
+        "expected": 5,
+        "pdf": 5,
+        "windows": 5,
+        "baseline": 0,
+        "imported": 5,
+        "allNumbers": true
+      }
+    ],
+    "totals": {
+      "expected": 40,
+      "baseline": 0,
+      "imported": 40,
+      "windows": 40,
+      "pdf": 40,
+      "allNumbers": 8
+    }
+  }
+}

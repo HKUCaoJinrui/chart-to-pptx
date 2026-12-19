@@ -1,0 +1,197 @@
+{
+  "title": "Eating at quick-service restaurants",
+  "kind": "column",
+  "axis": "Response",
+  "unit": "Share of respondents",
+  "source": "Masry et al., ChartQA (2022), Fig. 4 right · Selected responses · doi.org/10.18653/v1/2022.findings-acl.177",
+  "labels": [
+    "Love it",
+    "Like it",
+    "Hate it"
+  ],
+  "series": [
+    {
+      "name": "2014",
+      "color": "#2876DD",
+      "format": "0%",
+      "values": [
+        0.63,
+        0.26,
+        0.01
+      ],
+      "origins": [
+        "label",
+        "label",
+        "label"
+      ]
+    },
+    {
+      "name": "2010",
+      "color": "#0F283E",
+      "format": "0%",
+      "values": [
+        0.48,
+        0.22,
+        0.09
+      ],
+      "origins": [
+        "label",
+        "label",
+        "label"
+      ]
+    }
+  ],
+  "showValues": true,
+  "scan": {
+    "method": "column",
+    "width": 584,
+    "height": 441,
+    "plot": [
+      114,
+      36,
+      557,
+      349
+    ],
+    "range": [
+      0,
+      0.6
+    ],
+    "scalePixels": [
+      344,
+      47.900000000000034
+    ],
+    "unitsPerPixel": 0.002026342451874367,
+    "decimals": 3,
+    "colors": [
+      "#2876DD",
+      "#0F283E"
+    ],
+    "tolerance": 42,
+    "traces": [
+      [
+        {
+          "xy": [
+            158,
+            36
+          ],
+          "measured": 0.63,
+          "pixels": 0.62411,
+          "printed": "63%"
+        },
+        {
+          "xy": [
+            305,
+            219
+          ],
+          "measured": 0.26,
+          "pixels": 0.25329,
+          "printed": "26%"
+        },
+        {
+          "xy": [
+            452.5,
+            341
+          ],
+          "measured": 0.01,
+          "pixels": 0.00608,
+          "printed": "1%"
+        }
+      ],
+      [
+        {
+          "xy": [
+            219,
+            110
+          ],
+          "measured": 0.48,
+          "pixels": 0.47416,
+          "printed": "48%"
+        },
+        {
+          "xy": [
+            366,
+            238
+          ],
+          "measured": 0.22,
+          "pixels": 0.21479,
+          "printed": "22%"
+        },
+        {
+          "xy": [
+            514,
+            303
+          ],
+          "measured": 0.09,
+          "pixels": 0.08308,
+          "printed": "9%"
+        }
+      ]
+    ],
+    "auto": {
+      "basis": "ticks",
+      "anchors": [
+        {
+          "value": 0,
+          "at": 348.5
+        },
+        {
+          "value": 20,
+          "at": 249.5
+        },
+        {
+          "value": 40,
+          "at": 150.5
+        },
+        {
+          "value": 60,
+          "at": 52.5
+        }
+      ],
+      "unit": "%",
+      "weakLabels": [
+        0,
+        1,
+        2
+      ],
+      "labelBoxes": [
+        [
+          130,
+          359,
+          247,
+          403
+        ],
+        [
+          280,
+          358,
+          392,
+          403
+        ],
+        [
+          425,
+          359,
+          542,
+          403
+        ]
+      ],
+      "printed": 6,
+      "review": "Check the scale, legend order, category names and all estimates."
+    },
+    "sha256": "eacc5fa67f3d4e99599a576b500d4f7265f6e32277c3db8306d5b145471babc1",
+    "paper": {
+      "page": 9,
+      "box": [
+        0.33,
+        0.083,
+        0.487,
+        0.167
+      ],
+      "boxUnits": "fractions, left top right bottom from top left",
+      "dpi": 450,
+      "renderedSize": [
+        584,
+        441
+      ],
+      "pdfSHA256": "ce9867a4515564f2a8bed0eb33d1de39e556778efe3ab55a2dafc79b053403bf"
+    }
+  }
+}

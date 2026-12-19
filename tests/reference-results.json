@@ -1,0 +1,84 @@
+{
+  "input": "ccf44471634340646123994703de481c312ba07084afb584c2efa059387de5e2",
+  "eligible": 188,
+  "checked": 179,
+  "conflicts": [
+    {
+      "id": "multi_col_100291",
+      "series": 4,
+      "conflicting": 4
+    },
+    {
+      "id": "multi_col_100815",
+      "series": 5,
+      "conflicting": 4
+    },
+    {
+      "id": "multi_col_100870",
+      "series": 5,
+      "conflicting": 4
+    },
+    {
+      "id": "multi_col_21060",
+      "series": 2,
+      "conflicting": 2
+    },
+    {
+      "id": "multi_col_259",
+      "series": 2,
+      "conflicting": 2
+    },
+    {
+      "id": "multi_col_40202",
+      "series": 2,
+      "conflicting": 2
+    },
+    {
+      "id": "multi_col_40844",
+      "series": 2,
+      "conflicting": 2
+    },
+    {
+      "id": "multi_col_60653",
+      "series": 5,
+      "conflicting": 4
+    },
+    {
+      "id": "multi_col_60688",
+      "series": 4,
+      "conflicting": 4
+    },
+    {
+      "id": "multi_col_60971",
+      "series": 4,
+      "conflicting": 4
+    },
+    {
+      "id": "multi_col_80172",
+      "series": 2,
+      "conflicting": 2
+    },
+    {
+      "id": "multi_col_80177",
+      "series": 3,
+      "conflicting": 2
+    },
+    {
+      "id": "multi_col_80260",
+      "series": 4,
+      "conflicting": 4
+    },
+    {
+      "id": "multi_col_805",
+      "series": 4,
+      "conflicting": 4
+    },
+    {
+      "id": "multi_col_970",
+      "series": 2,
+      "conflicting": 2
+    }
+  ],
+  "failedDespiteDraft": 6,
+  "overlap": 1
+}

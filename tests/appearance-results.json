@@ -1,0 +1,2509 @@
+{
+ "pptx": "1.0.2",
+ "matplotlib": "3.10.3",
+ "office": "16.0 / 20625",
+ "metrics": [
+  "foreground edge F1 at two pixels",
+  "saturated area F1 at zero pixels"
+ ],
+ "counts": {
+  "all": {
+   "total": 120,
+   "returned": 100,
+   "manual": 20,
+   "numbers": 99,
+   "named": 83,
+   "font": 73,
+   "scale": 99,
+   "title": 100,
+   "edge": {
+    "faithful": 0.903048,
+    "polished": 0.088136,
+    "medianGain": 0.835648,
+    "wins": 100,
+    "ties": 0,
+    "losses": 0
+   },
+   "color": {
+    "faithful": 0.944566,
+    "polished": 0.341393,
+    "medianGain": 0.608853,
+    "wins": 100,
+    "ties": 0,
+    "losses": 0
+   }
+  },
+  "office": {
+   "total": 72,
+   "returned": 60,
+   "manual": 12,
+   "numbers": 59,
+   "named": 53,
+   "font": 48,
+   "scale": 60,
+   "title": 60,
+   "edge": {
+    "faithful": 0.971507,
+    "polished": 0.094178,
+    "medianGain": 0.901401,
+    "wins": 60,
+    "ties": 0,
+    "losses": 0
+   },
+   "color": {
+    "faithful": 0.947254,
+    "polished": 0.365468,
+    "medianGain": 0.576718,
+    "wins": 60,
+    "ties": 0,
+    "losses": 0
+   }
+  },
+  "plot": {
+   "total": 48,
+   "returned": 40,
+   "manual": 8,
+   "numbers": 40,
+   "named": 30,
+   "font": 25,
+   "scale": 39,
+   "title": 40,
+   "edge": {
+    "faithful": 0.800358,
+    "polished": 0.079075,
+    "medianGain": 0.739887,
+    "wins": 40,
+    "ties": 0,
+    "losses": 0
+   },
+   "color": {
+    "faithful": 0.940535,
+    "polished": 0.305282,
+    "medianGain": 0.634451,
+    "wins": 40,
+    "ties": 0,
+    "losses": 0
+   }
+  },
+  "line": {
+   "total": 40,
+   "returned": 31,
+   "manual": 9,
+   "numbers": 30,
+   "named": 27,
+   "font": 25,
+   "scale": 31,
+   "title": 31,
+   "edge": {
+    "faithful": 0.90872,
+    "polished": 0.088065,
+    "medianGain": 0.863088,
+    "wins": 31,
+    "ties": 0,
+    "losses": 0
+   },
+   "color": {
+    "faithful": 0.862424,
+    "polished": 0.029806,
+    "medianGain": 0.843846,
+    "wins": 31,
+    "ties": 0,
+    "losses": 0
+   }
+  },
+  "column": {
+   "total": 40,
+   "returned": 34,
+   "manual": 6,
+   "numbers": 34,
+   "named": 25,
+   "font": 23,
+   "scale": 34,
+   "title": 34,
+   "edge": {
+    "faithful": 0.915607,
+    "polished": 0.070806,
+    "medianGain": 0.877854,
+    "wins": 34,
+    "ties": 0,
+    "losses": 0
+   },
+   "color": {
+    "faithful": 0.98335,
+    "polished": 0.557504,
+    "medianGain": 0.451226,
+    "wins": 34,
+    "ties": 0,
+    "losses": 0
+   }
+  },
+  "bar": {
+   "total": 40,
+   "returned": 35,
+   "manual": 5,
+   "numbers": 35,
+   "named": 31,
+   "font": 25,
+   "scale": 34,
+   "title": 35,
+   "edge": {
+    "faithful": 0.885822,
+    "polished": 0.105035,
+    "medianGain": 0.767694,
+    "wins": 35,
+    "ties": 0,
+    "losses": 0
+   },
+   "color": {
+    "faithful": 0.979646,
+    "polished": 0.407435,
+    "medianGain": 0.577317,
+    "wins": 35,
+    "ties": 0,
+    "losses": 0
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "office-1",
+   "kind": "column",
+   "family": "Arial",
+   "png": "1d949d020aba67cfcfbc8abb19f7cd6baf7314c350b91cf3e6873e804df1fd82",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Arial",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.99467,
+    0.988842
+   ],
+   "polished": [
+    0.048177,
+    0.513798
+   ]
+  },
+  {
+   "id": "office-2",
+   "kind": "column",
+   "family": "Cambria",
+   "png": "15cd747036731dda43295d5572e81250992d5da4d27a277db22222670aa89f81",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Cambria",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.997091,
+    0.991479
+   ],
+   "polished": [
+    0.093453,
+    0.444828
+   ]
+  },
+  {
+   "id": "office-3",
+   "kind": "bar",
+   "family": "Segoe UI",
+   "png": "1aad1cdba52f97da4fb850e9902d921a39ae812e1f2dc0e238b6ac71760b794f",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Segoe UI",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.978826,
+    0.99072
+   ],
+   "polished": [
+    0.033221,
+    0.453399
+   ]
+  },
+  {
+   "id": "office-4",
+   "kind": "bar",
+   "family": "Trebuchet MS",
+   "png": "8aa6a04cc0bf2269e2ac88a8e1dcf63f1100a7e65d76bee6e1135d2307e35fb3",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Trebuchet MS",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.998208,
+    0.968382
+   ],
+   "polished": [
+    0.200148,
+    0.382051
+   ]
+  },
+  {
+   "id": "office-5",
+   "kind": "line",
+   "family": "Tahoma",
+   "png": "6f9e0ac44426489d5b71ee473716a5ce54c483ad661216a2be6205dcefd1cad1",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Tahoma",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.995181,
+    0.877295
+   ],
+   "polished": [
+    0.033899,
+    0.004051
+   ]
+  },
+  {
+   "id": "office-6",
+   "kind": "line",
+   "family": "Courier New",
+   "png": "6d56a408c88f451f6731b99b621208fc8aefd236d7f0f5fb717037bc36c71893",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Verdana",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.975134,
+    0.859412
+   ],
+   "polished": [
+    0.151046,
+    0.044797
+   ]
+  },
+  {
+   "id": "office-7",
+   "kind": "column",
+   "family": "Calibri",
+   "png": "b889626fe185fd2a47f98040cbcbbf8acde18a981017f40efd267f061d7f204d",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Calibri",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.997814,
+    0.993696
+   ],
+   "polished": [
+    0.04426,
+    0.496536
+   ]
+  },
+  {
+   "id": "office-8",
+   "kind": "column",
+   "family": "Tahoma",
+   "png": "7617540a6bbf025ebd7f2b50decae31c8d5628c2ceab1df82e5d96a3284da9e1",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Tahoma",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.980835,
+    0.991671
+   ],
+   "polished": [
+    0.070238,
+    0.559431
+   ]
+  },
+  {
+   "id": "office-9",
+   "kind": "bar",
+   "family": "Verdana",
+   "png": "7843f51fac269483041c3289dae76e2054e3dc12784219ef427dcae7d2f95be5",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Verdana",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    1.0,
+    0.980715
+   ],
+   "polished": [
+    0.048192,
+    0.467782
+   ]
+  },
+  {
+   "id": "office-10",
+   "kind": "bar",
+   "family": "Consolas",
+   "png": "c3064cc7690a930922820f991c067c6d92a24fe9a1aeeff344f467bce710266f",
+   "status": "manual"
+  },
+  {
+   "id": "office-11",
+   "kind": "line",
+   "family": "Times New Roman",
+   "png": "38e920b0a51bc15de40a6d88e56ba8ccb5ca3e6d3a50bd84b411f6355bbffb26",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Times New Roman",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    1.0,
+    0.972783
+   ],
+   "polished": [
+    0.100367,
+    0.0
+   ]
+  },
+  {
+   "id": "office-12",
+   "kind": "line",
+   "family": "Arial",
+   "png": "6fb4cde1551b57cdfe3ae627edde0f0bb275b407f0d8dd49bd58dc65b1a46b2d",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Arial",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.989626,
+    0.845653
+   ],
+   "polished": [
+    0.16664,
+    0.039874
+   ]
+  },
+  {
+   "id": "office-13",
+   "kind": "column",
+   "family": "Georgia",
+   "png": "d6927bc23dd40d102177eed1346d72bd1586cd4238447ee346af0019ae1db557",
+   "status": "manual"
+  },
+  {
+   "id": "office-14",
+   "kind": "column",
+   "family": "Times New Roman",
+   "png": "9171338233f9d6315629e3476600a79f7e8bb026f773d7dfeaf353c8ac511ef6",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Times New Roman",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.998504,
+    0.996239
+   ],
+   "polished": [
+    0.11049,
+    0.729896
+   ]
+  },
+  {
+   "id": "office-15",
+   "kind": "bar",
+   "family": "Cambria",
+   "png": "083de438685ba09fa6179d0e7ad6165e57dff8b3cbfb825d3c2d61ad7706f1e7",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Cambria",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.996684,
+    0.975411
+   ],
+   "polished": [
+    0.095762,
+    0.31608
+   ]
+  },
+  {
+   "id": "office-16",
+   "kind": "bar",
+   "family": "Palatino Linotype",
+   "png": "a4d20af82f5872b495f838b7001c04801f3adfe1fd104fb994f71c972441ce75",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Times New Roman",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.887167,
+    0.963058
+   ],
+   "polished": [
+    0.170099,
+    0.53383
+   ]
+  },
+  {
+   "id": "office-17",
+   "kind": "line",
+   "family": "Trebuchet MS",
+   "png": "2afa605271312186c8786e95e5754ace2a90290bd8da11622c0a65267b349fa5",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Trebuchet MS",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    1.0,
+    0.908523
+   ],
+   "polished": [
+    0.051499,
+    0.008346
+   ]
+  },
+  {
+   "id": "office-18",
+   "kind": "line",
+   "family": "Calibri",
+   "png": "83ff2cd303491f1d3ca9fc3336a0bc090c39cb7c8c202527e942ac9bbbc0dd6e",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Calibri",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.994987,
+    0.88335
+   ],
+   "polished": [
+    0.064039,
+    0.002027
+   ]
+  },
+  {
+   "id": "office-19",
+   "kind": "column",
+   "family": "Segoe UI",
+   "png": "873959aa99752a15c4ea83938a3ae6cd1db4ccb6916a46eaa2e81922e8807206",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Segoe UI",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.984043,
+    0.990974
+   ],
+   "polished": [
+    0.055764,
+    0.712793
+   ]
+  },
+  {
+   "id": "office-20",
+   "kind": "column",
+   "family": "Trebuchet MS",
+   "png": "ffd5efcba1c64e32e984ef17cb61b3a36ac6259533368f5c3b4269bcfb7c845d",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Trebuchet MS",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.998444,
+    0.993779
+   ],
+   "polished": [
+    0.087828,
+    0.678943
+   ]
+  },
+  {
+   "id": "office-21",
+   "kind": "bar",
+   "family": "Tahoma",
+   "png": "ffe19fed447a51c7b497e725ec61a77295e3ec71b2b412c65a1da2db839cc8ce",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Tahoma",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.989609,
+    0.978494
+   ],
+   "polished": [
+    0.052153,
+    0.461818
+   ]
+  },
+  {
+   "id": "office-22",
+   "kind": "bar",
+   "family": "Courier New",
+   "png": "e7bcd55867bf1bed750e9e3a91141a209129b6ced23507202a6449540cb47ab4",
+   "status": "draft",
+   "font": false,
+   "fontVote": "DejaVu Sans",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.788434,
+    0.971973
+   ],
+   "polished": [
+    0.172036,
+    0.565671
+   ]
+  },
+  {
+   "id": "office-23",
+   "kind": "line",
+   "family": "Consolas",
+   "png": "cce8eaf84c33a7b9ff50c61dc889ce4dd757c38764233f3dbb3d181a873c0a43",
+   "status": "manual"
+  },
+  {
+   "id": "office-24",
+   "kind": "line",
+   "family": "Georgia",
+   "png": "ce643760b49e545e3e9752fd30d294ded2f48b3548167279f3031abf09bb549c",
+   "status": "manual"
+  },
+  {
+   "id": "office-25",
+   "kind": "column",
+   "family": "Verdana",
+   "png": "671ca2a45b4566d8dc1c7e070872c5143d2d64738b0967bd68a7eeb3f0cbeb6a",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Verdana",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    1.0,
+    0.996339
+   ],
+   "polished": [
+    0.092256,
+    0.687445
+   ]
+  },
+  {
+   "id": "office-26",
+   "kind": "column",
+   "family": "Consolas",
+   "png": "b58b87826d29c2cc7cdf3bb9e94dd74bc2db24dd5ed6a809caf30acff42f74d1",
+   "status": "manual"
+  },
+  {
+   "id": "office-27",
+   "kind": "bar",
+   "family": "Times New Roman",
+   "png": "911dd592d343a264d7c8819f6bce52c590c3d95d7534f631fa0e325844c817fd",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Times New Roman",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    1.0,
+    0.989872
+   ],
+   "polished": [
+    0.084044,
+    0.354326
+   ]
+  },
+  {
+   "id": "office-28",
+   "kind": "bar",
+   "family": "Arial",
+   "png": "1e1152d8c272306b852935dd658a023906315c3146b894e7edb7c2ab4c0a453e",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Arial",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.998615,
+    0.97195
+   ],
+   "polished": [
+    0.142877,
+    0.351989
+   ]
+  },
+  {
+   "id": "office-29",
+   "kind": "line",
+   "family": "Palatino Linotype",
+   "png": "b30cfcf22dde5f521e89a3b0db50a515a17852ed9cb71530c3b1377972bc702e",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Times New Roman",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.97654,
+    0.846706
+   ],
+   "polished": [
+    0.029874,
+    0.0
+   ]
+  },
+  {
+   "id": "office-30",
+   "kind": "line",
+   "family": "Segoe UI",
+   "png": "b6cc842bcb7978e8948f875dcb15094e2c384c23120289491c8a983a6adbca2b",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Segoe UI",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.985369,
+    0.823437
+   ],
+   "polished": [
+    0.090006,
+    0.03821
+   ]
+  },
+  {
+   "id": "office-31",
+   "kind": "column",
+   "family": "Cambria",
+   "png": "9d8880a928c588975405aeb34c3c9201a77c096bc04a3d30c3adb6370977ae6b",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Cambria",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.995851,
+    0.993363
+   ],
+   "polished": [
+    0.043896,
+    0.518147
+   ]
+  },
+  {
+   "id": "office-32",
+   "kind": "column",
+   "family": "Palatino Linotype",
+   "png": "5518ef495011a76dbbaec470a0d82e858d44b42938a3220dbc06fc7f4be4f02a",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Times New Roman",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.938937,
+    0.994809
+   ],
+   "polished": [
+    0.071242,
+    0.685589
+   ]
+  },
+  {
+   "id": "office-33",
+   "kind": "bar",
+   "family": "Trebuchet MS",
+   "png": "d80f5747eaeed644022773092d0423f8d3e1341237b1a0d330bc2bd835df2d8a",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Trebuchet MS",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.998461,
+    0.982736
+   ],
+   "polished": [
+    0.123383,
+    0.489567
+   ]
+  },
+  {
+   "id": "office-34",
+   "kind": "bar",
+   "family": "Calibri",
+   "png": "5fa2b64c0f7e364147571aceab81bfeca5c390142c18fb2fc9936f994976b162",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Calibri",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.875358,
+    0.984331
+   ],
+   "polished": [
+    0.122374,
+    0.356341
+   ]
+  },
+  {
+   "id": "office-35",
+   "kind": "line",
+   "family": "Courier New",
+   "png": "57a31b1ca1411ccc1e4bcb173412cc66a5f10cdcb4ce4c3e8cedc0bc008dedd6",
+   "status": "draft",
+   "font": false,
+   "fontVote": "DejaVu Sans",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.977483,
+    0.929107
+   ],
+   "polished": [
+    0.061962,
+    0.067266
+   ]
+  },
+  {
+   "id": "office-36",
+   "kind": "line",
+   "family": "Verdana",
+   "png": "fb5ecc3dc93c74089ce0ad997602316e6b6be3e0f5c12b12b31d59130111b630",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Verdana",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.979064,
+    0.84932
+   ],
+   "polished": [
+    0.083871,
+    0.034016
+   ]
+  },
+  {
+   "id": "office-37",
+   "kind": "column",
+   "family": "Tahoma",
+   "png": "5d3d6c882f2bb6616eb70b11db13059a2330b2fcfb23946301778a8b5b3e4761",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Tahoma",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.997392,
+    0.997968
+   ],
+   "polished": [
+    0.079306,
+    0.67896
+   ]
+  },
+  {
+   "id": "office-38",
+   "kind": "column",
+   "family": "Courier New",
+   "png": "a9e03125390f1256ac42e2b036c59e6555bba031b15a9b737f62b1f3d469b8aa",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Verdana",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.960408,
+    0.992671
+   ],
+   "polished": [
+    0.15324,
+    0.825949
+   ]
+  },
+  {
+   "id": "office-39",
+   "kind": "bar",
+   "family": "Consolas",
+   "png": "aea374c7e8f646a65dfbdc0d3b9d6f9737f10ca785a012a5ccbb5024609e3a41",
+   "status": "manual"
+  },
+  {
+   "id": "office-40",
+   "kind": "bar",
+   "family": "Georgia",
+   "png": "cc664404a51fd339f228dd5676757e0549e3f65d819339a698291173b9b9f4c5",
+   "status": "manual"
+  },
+  {
+   "id": "office-41",
+   "kind": "line",
+   "family": "Arial",
+   "png": "d614ea7b10d0274032e59d6cf9b50eb8664d188ac07983cb488690c1e6d4640b",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Arial",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    1.0,
+    0.902914
+   ],
+   "polished": [
+    0.074404,
+    0.012818
+   ]
+  },
+  {
+   "id": "office-42",
+   "kind": "line",
+   "family": "Cambria",
+   "png": "cec9a923c68ce11dbd1cde725c5092174daa1502ddf70636b80bd4347dd916f8",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Cambria",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.996733,
+    0.910573
+   ],
+   "polished": [
+    0.15677,
+    0.054404
+   ]
+  },
+  {
+   "id": "office-43",
+   "kind": "column",
+   "family": "Times New Roman",
+   "png": "f8efe1ef8048626f071967cdcc5ddcacb1150ed1b2f7e3b767354f75bf58d462",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Times New Roman",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.972719,
+    0.989104
+   ],
+   "polished": [
+    0.055771,
+    0.715928
+   ]
+  },
+  {
+   "id": "office-44",
+   "kind": "column",
+   "family": "Arial",
+   "png": "44c17148afc3906d5b89b4c21d76e48e3ca4f71cf3ac5258a9a369a3906f5ea0",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Arial",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    1.0,
+    0.991203
+   ],
+   "polished": [
+    0.060573,
+    0.388384
+   ]
+  },
+  {
+   "id": "office-45",
+   "kind": "bar",
+   "family": "Palatino Linotype",
+   "png": "f2b391356c6e9d3187dc1b6bb30903750defb4ef397703b42e45922a72d585a1",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Times New Roman",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.967564,
+    0.985576
+   ],
+   "polished": [
+    0.052896,
+    0.321808
+   ]
+  },
+  {
+   "id": "office-46",
+   "kind": "bar",
+   "family": "Segoe UI",
+   "png": "4ad47d92073c64bd5db6c933cdd710a6c6ca5aa8d73ca80c92a94ca016c772f4",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Segoe UI",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.834603,
+    0.981411
+   ],
+   "polished": [
+    0.066909,
+    0.667301
+   ]
+  },
+  {
+   "id": "office-47",
+   "kind": "line",
+   "family": "Calibri",
+   "png": "c51d7399173138550514e3f920f628825e8e6e40795e75bcfb5c0c99b5380363",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Calibri",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.999329,
+    0.861664
+   ],
+   "polished": [
+    0.078352,
+    0.044063
+   ]
+  },
+  {
+   "id": "office-48",
+   "kind": "line",
+   "family": "Tahoma",
+   "png": "ca8207c34c5679256d69645407c6b6a73b9fb1d11908a86ad709e8f3094c9f91",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Tahoma",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.981954,
+    0.878835
+   ],
+   "polished": [
+    0.118866,
+    0.017469
+   ]
+  },
+  {
+   "id": "office-49",
+   "kind": "column",
+   "family": "Trebuchet MS",
+   "png": "602496595a3362d9f3858f5e310884c720231bc9e6f7401c48711511830f4a4a",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Trebuchet MS",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.998657,
+    0.996205
+   ],
+   "polished": [
+    0.037438,
+    0.793874
+   ]
+  },
+  {
+   "id": "office-50",
+   "kind": "column",
+   "family": "Calibri",
+   "png": "6b9b06765bce40a2b45043ed92d71c5941f432b3dbb2661387599900457a75a1",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Calibri",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.998131,
+    0.993693
+   ],
+   "polished": [
+    0.086737,
+    0.493671
+   ]
+  },
+  {
+   "id": "office-51",
+   "kind": "bar",
+   "family": "Courier New",
+   "png": "abd22b6f6dca273db7cc4a6022f6cf16a0a5c610fff7f4b9217d2e27448f7046",
+   "status": "draft",
+   "font": false,
+   "fontVote": "DejaVu Sans",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.955974,
+    0.980854
+   ],
+   "polished": [
+    0.210309,
+    0.506671
+   ]
+  },
+  {
+   "id": "office-52",
+   "kind": "bar",
+   "family": "Verdana",
+   "png": "b8d5004afd96c63a5416891d98a690b53df38b7fb269fd47231f47b9e4a820e8",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Verdana",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.988442,
+    0.962664
+   ],
+   "polished": [
+    0.161618,
+    0.386545
+   ]
+  },
+  {
+   "id": "office-53",
+   "kind": "line",
+   "family": "Georgia",
+   "png": "ddf7e529da0877fb4a71fb05576c0eaade358cba7b2685a5a1c60e9c13805888",
+   "status": "manual"
+  },
+  {
+   "id": "office-54",
+   "kind": "line",
+   "family": "Times New Roman",
+   "png": "d315502397a8d91ffeaaf501d0ebe4d32a3677166577d8bceac287f6c2189485",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Times New Roman",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.995942,
+    0.898954
+   ],
+   "polished": [
+    0.082797,
+    0.023137
+   ]
+  },
+  {
+   "id": "office-55",
+   "kind": "column",
+   "family": "Consolas",
+   "png": "8956f285928292d09c959eca1c86adf10bc4d54433d114f8a9264a1eca46f08e",
+   "status": "manual"
+  },
+  {
+   "id": "office-56",
+   "kind": "column",
+   "family": "Georgia",
+   "png": "091fbbddf516af42e78afc7f7674c399dd41f2cb498e03057a80e6058111a46c",
+   "status": "manual"
+  },
+  {
+   "id": "office-57",
+   "kind": "bar",
+   "family": "Arial",
+   "png": "2f203ecdca6d16f5ab965a96263a31f6aad1eb4c990e9a0436bc4d4cea0b3cae",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Arial",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.95534,
+    0.963531
+   ],
+   "polished": [
+    0.087165,
+    0.278613
+   ]
+  },
+  {
+   "id": "office-58",
+   "kind": "bar",
+   "family": "Cambria",
+   "png": "219dddd2f4d5e7fee372ac2de66c3f4aa6e8869f27fe287051c097e7e8eb4db5",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Cambria",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.864418,
+    0.974393
+   ],
+   "polished": [
+    0.167152,
+    0.397076
+   ]
+  },
+  {
+   "id": "office-59",
+   "kind": "line",
+   "family": "Segoe UI",
+   "png": "29cba876eb04445da1d1ea9dbb0bf018d84248745fe731a5a44b47a7506c2564",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Segoe UI",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.977712,
+    0.643221
+   ],
+   "polished": [
+    0.040837,
+    0.007734
+   ]
+  },
+  {
+   "id": "office-60",
+   "kind": "line",
+   "family": "Trebuchet MS",
+   "png": "beabe08439761cf8a1097a12cc5e93da76daa147378d7e3190f94b8d4f70339f",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Trebuchet MS",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.989861,
+    0.86486
+   ],
+   "polished": [
+    0.172251,
+    0.051221
+   ]
+  },
+  {
+   "id": "office-61",
+   "kind": "column",
+   "family": "Palatino Linotype",
+   "png": "d89aefacd3a718566055c5f31e8d548b0e5dfcbe7e8a6ff0fad15c025d29bb97",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Times New Roman",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.968871,
+    0.995919
+   ],
+   "polished": [
+    0.05778,
+    0.692044
+   ]
+  },
+  {
+   "id": "office-62",
+   "kind": "column",
+   "family": "Segoe UI",
+   "png": "f767d2db6f6567effda82234c4e01a7c1ae3125a476c261a0069b08c7a4feffa",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Segoe UI",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.985128,
+    0.986852
+   ],
+   "polished": [
+    0.093511,
+    0.715298
+   ]
+  },
+  {
+   "id": "office-63",
+   "kind": "bar",
+   "family": "Calibri",
+   "png": "cdf847df062bcc46eef80a19ca5eaf5722a82d578b0ab72c34e921008e21b471",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Calibri",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.995945,
+    0.981647
+   ],
+   "polished": [
+    0.031761,
+    0.381701
+   ]
+  },
+  {
+   "id": "office-64",
+   "kind": "bar",
+   "family": "Tahoma",
+   "png": "a820dbfc19dbd2ac7d32de1a61d9f5b2d742ccda38c108f5d26bc78be192df7f",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Tahoma",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.978665,
+    0.983991
+   ],
+   "polished": [
+    0.140305,
+    0.460115
+   ]
+  },
+  {
+   "id": "office-65",
+   "kind": "line",
+   "family": "Verdana",
+   "png": "763c701a2501291f735c1ec6f286543d1b1ae063237fc910385cda00a61fe2cf",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Verdana",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.986972,
+    0.885384
+   ],
+   "polished": [
+    0.087856,
+    0.040007
+   ]
+  },
+  {
+   "id": "office-66",
+   "kind": "line",
+   "family": "Consolas",
+   "png": "5409c23e3704eda2f8a8298aa6c823998d0524a7a905a37a8aa15ff6fec28bff",
+   "status": "manual"
+  },
+  {
+   "id": "office-67",
+   "kind": "column",
+   "family": "Courier New",
+   "png": "1174d3c228be9ac86b973450b6506c0acce3cdff474293734e8c91799046047e",
+   "status": "draft",
+   "font": false,
+   "fontVote": "DejaVu Sans",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.890517,
+    0.997451
+   ],
+   "polished": [
+    0.154458,
+    0.831059
+   ]
+  },
+  {
+   "id": "office-68",
+   "kind": "column",
+   "family": "Verdana",
+   "png": "e65ad4ee70146112a440a376002dc19c9366bef710395e51f487d68b79f4c453",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Verdana",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.98894,
+    0.995116
+   ],
+   "polished": [
+    0.087061,
+    0.524903
+   ]
+  },
+  {
+   "id": "office-69",
+   "kind": "bar",
+   "family": "Georgia",
+   "png": "c5eeeda8ed13bb90cdc48dd9992c0e187cf9ff088e311ae99011e071a493c7d2",
+   "status": "manual"
+  },
+  {
+   "id": "office-70",
+   "kind": "bar",
+   "family": "Times New Roman",
+   "png": "717b18dc8c08a10db839dda6795e783e3a3a570a4c8e5f5a071963873c62aa0a",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Times New Roman",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.833206,
+    0.977081
+   ],
+   "polished": [
+    0.087354,
+    0.49027
+   ]
+  },
+  {
+   "id": "office-71",
+   "kind": "line",
+   "family": "Cambria",
+   "png": "98b0871f2a0869172287f67d52556aec5aa0d37abe8d8bbc98f5310fe9205c8c",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Cambria",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.996799,
+    0.926019
+   ],
+   "polished": [
+    0.101145,
+    0.109097
+   ]
+  },
+  {
+   "id": "office-72",
+   "kind": "line",
+   "family": "Palatino Linotype",
+   "png": "0de90d65241467117662fd92683f3b41f0acb75433049bf4cd9f8a092f3517a3",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Times New Roman",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": false,
+   "named": false,
+   "faithful": [
+    0.959271,
+    0.851076
+   ],
+   "polished": [
+    0.070942,
+    0.01909
+   ]
+  },
+  {
+   "id": "plot-1",
+   "kind": "column",
+   "family": "DejaVu Sans",
+   "png": "ca7eda955b69461ccf4e45fa2b8f752202cd372ef7ff637715284322fd282f9b",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Tahoma",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.922966,
+    0.997835
+   ],
+   "polished": [
+    0.062796,
+    0.401507
+   ]
+  },
+  {
+   "id": "plot-2",
+   "kind": "column",
+   "family": "Cambria",
+   "png": "262c61f255266a2cc65f8c11ddfa6787a90e464ca0734a1a3a0f3c88f9e18714",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Cambria",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.82629,
+    0.988727
+   ],
+   "polished": [
+    0.058554,
+    0.566782
+   ]
+  },
+  {
+   "id": "plot-3",
+   "kind": "bar",
+   "family": "DejaVu Sans",
+   "png": "695001a8a6d4e7e55a6da23bb2b30e189f7f133cc62c892736b1bb16ad8c1fdd",
+   "status": "draft",
+   "font": true,
+   "fontVote": "DejaVu Sans",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.700164,
+    0.995828
+   ],
+   "polished": [
+    0.056552,
+    0.502275
+   ]
+  },
+  {
+   "id": "plot-4",
+   "kind": "bar",
+   "family": "Trebuchet MS",
+   "png": "ab9ffc26c58f08a56ceef715f60791dd241208ab96ef1dd73d60a68b9bdfef8e",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Trebuchet MS",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.864031,
+    0.987543
+   ],
+   "polished": [
+    0.114145,
+    0.42993
+   ]
+  },
+  {
+   "id": "plot-5",
+   "kind": "line",
+   "family": "DejaVu Sans",
+   "png": "41149faa9f79c2542fe554db738baae5f4580355be6c7aa1841fe012401509ec",
+   "status": "draft",
+   "font": true,
+   "fontVote": "DejaVu Sans",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.656499,
+    0.903654
+   ],
+   "polished": [
+    0.058789,
+    0.054455
+   ]
+  },
+  {
+   "id": "plot-6",
+   "kind": "line",
+   "family": "Courier New",
+   "png": "626f8f9b233ba9b61e88db1c2c422296c5a48b6e37d55f9584646b58ebe9ceb7",
+   "status": "manual"
+  },
+  {
+   "id": "plot-7",
+   "kind": "column",
+   "family": "Calibri",
+   "png": "77365df7bec8428162ab40af8f0585617a884958401cef3ea18d0006c43093ea",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Calibri",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.791464,
+    0.993109
+   ],
+   "polished": [
+    0.114485,
+    0.309177
+   ]
+  },
+  {
+   "id": "plot-8",
+   "kind": "column",
+   "family": "DejaVu Sans",
+   "png": "ae7a019200549c00744d4feb4c2d8753c444b0955fd757b8ea8e5412df1bad9c",
+   "status": "draft",
+   "font": true,
+   "fontVote": "DejaVu Sans",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.779752,
+    0.987057
+   ],
+   "polished": [
+    0.081508,
+    0.413532
+   ]
+  },
+  {
+   "id": "plot-9",
+   "kind": "bar",
+   "family": "Verdana",
+   "png": "68ec18303436f1f348f0a9ac12884c69715900a2300ace571d0e6bec7c0eac9f",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Tahoma",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.926256,
+    0.985995
+   ],
+   "polished": [
+    0.120372,
+    0.379398
+   ]
+  },
+  {
+   "id": "plot-10",
+   "kind": "bar",
+   "family": "DejaVu Sans",
+   "png": "844c3668b1c5ab0aaa8ef18f771499d21d94da5f4da8836fa545bb3c7edde132",
+   "status": "draft",
+   "font": true,
+   "fontVote": "DejaVu Sans",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.759535,
+    0.991757
+   ],
+   "polished": [
+    0.084264,
+    0.380648
+   ]
+  },
+  {
+   "id": "plot-11",
+   "kind": "line",
+   "family": "Times New Roman",
+   "png": "f08996fd0abf50c9db56e171ec19e32deefe642c4ba1736b60ec5055a7d806b9",
+   "status": "manual"
+  },
+  {
+   "id": "plot-12",
+   "kind": "line",
+   "family": "DejaVu Sans",
+   "png": "5328c763f6d19c688b0a6086bfd1669bb03c7678c4fec5e69d343f7e71cf04aa",
+   "status": "draft",
+   "font": true,
+   "fontVote": "DejaVu Sans",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.775787,
+    0.896828
+   ],
+   "polished": [
+    0.063612,
+    0.026799
+   ]
+  },
+  {
+   "id": "plot-13",
+   "kind": "column",
+   "family": "Georgia",
+   "png": "8972f88d944e26027fe9e00cc54f1100a9e1b4c432f236c252dfafd74a09df7d",
+   "status": "manual"
+  },
+  {
+   "id": "plot-14",
+   "kind": "column",
+   "family": "Times New Roman",
+   "png": "d85a74dbe0f2efd23fe98be2368dfc399d37e62cedbe2a2917ab2ddcc2a3950d",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Times New Roman",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.832403,
+    0.986039
+   ],
+   "polished": [
+    0.102435,
+    0.367585
+   ]
+  },
+  {
+   "id": "plot-15",
+   "kind": "bar",
+   "family": "Cambria",
+   "png": "6b1d7f63eba72a41e6cb7f90c50cd3125b447482a94c414c99d8613ada6a381c",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Cambria",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.808188,
+    0.991136
+   ],
+   "polished": [
+    0.147872,
+    0.204072
+   ]
+  },
+  {
+   "id": "plot-16",
+   "kind": "bar",
+   "family": "Palatino Linotype",
+   "png": "e5960af6bc25ea0ee896f86cb6f6d9e67511a0e0cb47fdfe8911d658cc8c7e11",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Times New Roman",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.804113,
+    0.97725
+   ],
+   "polished": [
+    0.086272,
+    0.305364
+   ]
+  },
+  {
+   "id": "plot-17",
+   "kind": "line",
+   "family": "Trebuchet MS",
+   "png": "bd394fb280f9802da833f99f1da65cb124d6e971f8c0128284a22bbac9e985b9",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Trebuchet MS",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.863427,
+    0.838287
+   ],
+   "polished": [
+    0.089041,
+    0.017367
+   ]
+  },
+  {
+   "id": "plot-18",
+   "kind": "line",
+   "family": "Calibri",
+   "png": "7c77a3aa3cebefb521a02556deba7eb73712543e0ce50586fd0e3b6627801819",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Calibri",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.817205,
+    0.791871
+   ],
+   "polished": [
+    0.057741,
+    0.005354
+   ]
+  },
+  {
+   "id": "plot-19",
+   "kind": "column",
+   "family": "DejaVu Sans",
+   "png": "c7bf7b12b6e83139a10c675ca7191bbf2abcba6d3f07eaa7d2d84c0a7f2f3d52",
+   "status": "draft",
+   "font": true,
+   "fontVote": "DejaVu Sans",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.768612,
+    0.995474
+   ],
+   "polished": [
+    0.020511,
+    0.630461
+   ]
+  },
+  {
+   "id": "plot-20",
+   "kind": "column",
+   "family": "Trebuchet MS",
+   "png": "159aa2d5a32965e1249518f8bd3b37d78d2d511fb2a8bf8a7b1afe5949938d3b",
+   "status": "manual"
+  },
+  {
+   "id": "plot-21",
+   "kind": "bar",
+   "family": "DejaVu Sans",
+   "png": "3bf937f65b473df748cdbe1e457cbe31b7075dff88676f455e3d3a38e7ba7279",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Arial",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.767435,
+    0.99581
+   ],
+   "polished": [
+    0.105978,
+    0.506767
+   ]
+  },
+  {
+   "id": "plot-22",
+   "kind": "bar",
+   "family": "Courier New",
+   "png": "8236347bcf69253acb4daf31a0ed6358adbb662bfb335e2b389ef3525948a691",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Segoe UI",
+   "confidence": "fair",
+   "scale": false,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.585293,
+    0.871418
+   ],
+   "polished": [
+    0.087156,
+    0.370937
+   ]
+  },
+  {
+   "id": "plot-23",
+   "kind": "line",
+   "family": "DejaVu Sans",
+   "png": "04bd3fcd79ab03025e46612e0b0aabf611b741a2df1764ee2fb65a9191e124ef",
+   "status": "draft",
+   "font": true,
+   "fontVote": "DejaVu Sans",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.796141,
+    0.896154
+   ],
+   "polished": [
+    0.039291,
+    0.015231
+   ]
+  },
+  {
+   "id": "plot-24",
+   "kind": "line",
+   "family": "Georgia",
+   "png": "9908763d40fe2559edf55499c029ba1340791479892f785a1084cc9197cf5776",
+   "status": "manual"
+  },
+  {
+   "id": "plot-25",
+   "kind": "column",
+   "family": "Verdana",
+   "png": "48f10c384804f807a2a63521b37476b6180342eb01c5ebfc96a6564e9ca3714b",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Tahoma",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.922528,
+    0.994323
+   ],
+   "polished": [
+    0.064858,
+    0.501675
+   ]
+  },
+  {
+   "id": "plot-26",
+   "kind": "column",
+   "family": "DejaVu Sans",
+   "png": "ba73c3e2571e36f3f029b41be2c552d9cd5ee99c2f66db58fb4d487c32f3d77a",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Verdana",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.869287,
+    0.99069
+   ],
+   "polished": [
+    0.049234,
+    0.439616
+   ]
+  },
+  {
+   "id": "plot-27",
+   "kind": "bar",
+   "family": "Times New Roman",
+   "png": "5e43d75511ee37df2abd7ad61340ddda30dca349ce46336b15aa7cae1a846f48",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Times New Roman",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.769598,
+    0.994834
+   ],
+   "polished": [
+    0.021393,
+    0.425815
+   ]
+  },
+  {
+   "id": "plot-28",
+   "kind": "bar",
+   "family": "DejaVu Sans",
+   "png": "ed5e8479b0dc37e610a17867d88be82ada248e773c0dec0ef779dad01d159d13",
+   "status": "draft",
+   "font": true,
+   "fontVote": "DejaVu Sans",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.863572,
+    0.987814
+   ],
+   "polished": [
+    0.092402,
+    0.339345
+   ]
+  },
+  {
+   "id": "plot-29",
+   "kind": "line",
+   "family": "Palatino Linotype",
+   "png": "7e870da71c4e4027bc33915d82d384735a980f00f5b48bcb4e32f47b312efef1",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Times New Roman",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.811645,
+    0.867243
+   ],
+   "polished": [
+    0.143271,
+    0.049887
+   ]
+  },
+  {
+   "id": "plot-30",
+   "kind": "line",
+   "family": "DejaVu Sans",
+   "png": "270a066aa58fa30653aa960c4127c6d9dec84b714b0989ba433249d5c68d05b4",
+   "status": "draft",
+   "font": true,
+   "fontVote": "DejaVu Sans",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.84243,
+    0.86878
+   ],
+   "polished": [
+    0.066874,
+    0.024934
+   ]
+  },
+  {
+   "id": "plot-31",
+   "kind": "column",
+   "family": "Cambria",
+   "png": "2af3f724cc3c6835d7ba80aea164df813b709fee10ce387b1b815b12724e77af",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Georgia",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.560804,
+    0.687373
+   ],
+   "polished": [
+    0.016553,
+    0.565374
+   ]
+  },
+  {
+   "id": "plot-32",
+   "kind": "column",
+   "family": "Palatino Linotype",
+   "png": "0a9d6eba09b111cdb498be1e4763c5862965172f9a3e3c037e965f633ad061fe",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Times New Roman",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.791116,
+    0.988807
+   ],
+   "polished": [
+    0.049873,
+    0.442641
+   ]
+  },
+  {
+   "id": "plot-33",
+   "kind": "bar",
+   "family": "Trebuchet MS",
+   "png": "c009762bf442a7bd7437e92ba2643ad832a22fb0fc7fd1740177f838216c7f51",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Trebuchet MS",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.923298,
+    0.996958
+   ],
+   "polished": [
+    0.184768,
+    0.310844
+   ]
+  },
+  {
+   "id": "plot-34",
+   "kind": "bar",
+   "family": "Calibri",
+   "png": "5187c0ccdcdd020881afb1c1e03b1d9763ce987c5581ef03960c2693ff3ef762",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Calibri",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.864599,
+    0.985187
+   ],
+   "polished": [
+    0.081717,
+    0.328521
+   ]
+  },
+  {
+   "id": "plot-35",
+   "kind": "line",
+   "family": "Courier New",
+   "png": "0c8a6b4668edc85c834402694d415fe38e317961c96a09db8460d6acd2191e36",
+   "status": "manual"
+  },
+  {
+   "id": "plot-36",
+   "kind": "line",
+   "family": "Verdana",
+   "png": "9cf36cfe815437f3fbd87491c86a2d07417773990c05472ca7f01b06a899be71",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Verdana",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.766147,
+    0.772845
+   ],
+   "polished": [
+    0.069883,
+    0.037281
+   ]
+  },
+  {
+   "id": "plot-37",
+   "kind": "column",
+   "family": "DejaVu Sans",
+   "png": "b0f020e5c96268f3dacd22e2f7786db80e9035bc77ae34eb634f69d125658da4",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Tahoma",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.928076,
+    0.995806
+   ],
+   "polished": [
+    0.085176,
+    0.375373
+   ]
+  },
+  {
+   "id": "plot-38",
+   "kind": "column",
+   "family": "Courier New",
+   "png": "06ba5cc7a1361e880f8cc1e35099a6f24ab2114613e3a54337d704306b1319ba",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Verdana",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.847429,
+    0.987922
+   ],
+   "polished": [
+    0.052564,
+    0.593337
+   ]
+  },
+  {
+   "id": "plot-39",
+   "kind": "bar",
+   "family": "DejaVu Sans",
+   "png": "d84b1eacfd96642f11caee83837f48001394453eb2a534c43c6315a8bf096f33",
+   "status": "draft",
+   "font": true,
+   "fontVote": "DejaVu Sans",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.734983,
+    0.996075
+   ],
+   "polished": [
+    0.037204,
+    0.379085
+   ]
+  },
+  {
+   "id": "plot-40",
+   "kind": "bar",
+   "family": "Georgia",
+   "png": "028b53d98456a792b8d20b709857e8982dbb0aa76c3e0cf8cdb3a8f58233ab5b",
+   "status": "manual"
+  },
+  {
+   "id": "plot-41",
+   "kind": "line",
+   "family": "DejaVu Sans",
+   "png": "46f45fd8106e5085e00acd2cdda5f264fead23ab9787bc8cfb93b1a6ce1cefa4",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Tahoma",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.624233,
+    0.792936
+   ],
+   "polished": [
+    0.138361,
+    0.027856
+   ]
+  },
+  {
+   "id": "plot-42",
+   "kind": "line",
+   "family": "Cambria",
+   "png": "6f7c1786010ac422a2de4f1d885dde7c21f81d9a389dc36ebc5e17e5001e9293",
+   "status": "manual"
+  },
+  {
+   "id": "plot-43",
+   "kind": "column",
+   "family": "Times New Roman",
+   "png": "a91bfe4e062554e503172ed813924f404e04dad23c1a624f84a1af81dd3c1920",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Times New Roman",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.856036,
+    0.997469
+   ],
+   "polished": [
+    0.0231,
+    0.343553
+   ]
+  },
+  {
+   "id": "plot-44",
+   "kind": "column",
+   "family": "DejaVu Sans",
+   "png": "e0acaa6d8b5b568bebef60d6fc19bb4c1553b6b5b5050a5ab21f7ffc116adc11",
+   "status": "draft",
+   "font": true,
+   "fontVote": "DejaVu Sans",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": false,
+   "faithful": [
+    0.786934,
+    0.975903
+   ],
+   "polished": [
+    0.042276,
+    0.317045
+   ]
+  },
+  {
+   "id": "plot-45",
+   "kind": "bar",
+   "family": "Palatino Linotype",
+   "png": "2501a751e849ea2e1fb89e9c0f4a802b1c023aff9e99ce4a56db651d3342b12d",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Times New Roman",
+   "confidence": "strong",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.943446,
+    0.993
+   ],
+   "polished": [
+    0.084772,
+    0.311743
+   ]
+  },
+  {
+   "id": "plot-46",
+   "kind": "bar",
+   "family": "DejaVu Sans",
+   "png": "4e3b18a97af9a0edf13eca8180ebe12d5c0f5015d54a52d0d9eef848f6210157",
+   "status": "draft",
+   "font": false,
+   "fontVote": "Verdana",
+   "confidence": "weak",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.803753,
+    0.988199
+   ],
+   "polished": [
+    0.121602,
+    0.46252
+   ]
+  },
+  {
+   "id": "plot-47",
+   "kind": "line",
+   "family": "Calibri",
+   "png": "242fed281ad4f811e1e320a2990a72ff2068739f5da33f4044fad1d10960603d",
+   "status": "draft",
+   "font": true,
+   "fontVote": "Calibri",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.687965,
+    0.773425
+   ],
+   "polished": [
+    0.103659,
+    0.0
+   ]
+  },
+  {
+   "id": "plot-48",
+   "kind": "line",
+   "family": "DejaVu Sans",
+   "png": "9d3069b715fd5549160fd8a1298725f75c271617589175acff1199704c1ef0c1",
+   "status": "draft",
+   "font": true,
+   "fontVote": "DejaVu Sans",
+   "confidence": "fair",
+   "scale": true,
+   "title": true,
+   "numbers": true,
+   "named": true,
+   "faithful": [
+    0.770888,
+    0.914028
+   ],
+   "polished": [
+    0.082074,
+    0.047196
+   ]
+  }
+ ]
+}
